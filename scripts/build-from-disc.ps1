@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+﻿# SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (c) 2026 the openrac-deadlocked contributors
 #
 # Builds the Ratchet: Deadlocked (NTSC-U) PC port on THIS computer from YOUR OWN disc image, in one go:
@@ -39,7 +39,7 @@ Set-StrictMode -Version 2
 # The exact source this hub was tested with. Bump it (and note it in the README) when testers should move to a new build.
 $ForkUrl      = 'https://github.com/hdglifezach/OpenRAC.git'
 $Branch       = 'rac4-bootcamp-wip'
-$PinnedCommit = 'c2aa3cd447e9be1d8902c1c15c8dcc85672c869e'
+$PinnedCommit = '9970f0f8117f1680b534e4e96044e14cd3a898ca'
 $NeedFreeGb   = 25
 
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path

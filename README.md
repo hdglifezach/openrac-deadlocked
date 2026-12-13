@@ -13,26 +13,21 @@ Last checked 2026-12-13. Live view: **[rc.wizhouse.online](https://rc.wizhouse.o
 
 | | |
 |---|---|
-| Challenges that reach a results screen | **58 of 88** confirmed. Many of those wins used test aids (warp, teleport, god mode), and are marked as such on the tracker. |
-| Challenges that start and play | all 88 (the other 30 are not finished yet) |
-| Planets that load | 11 of 11, no crashes in long test runs |
-| The campaign | beatable to the credits (the last fight with Vox has no results screen and is not counted above) |
-| Platforms | **Windows only** for now. It is built and tested on Windows 11 with an NVIDIA card. |
+| Challenges | **all 88 of 88 beaten** on the PC port (the owner played most of them by hand; some early ones used test aids like god mode) |
+| The campaign | **beatable start to finish**, final boss and credits included |
+| Planets | 11 of 11 load and play; no known crashes |
+| Platforms | **Windows only** for now. Built and tested on Windows 11 with an NVIDIA card. |
 | Disc | NTSC-U (North America) only: serial `SCUS_974.65`. PAL is not supported yet. |
 
 It is an early port. Expect bugs; finding them is the point of this hub.
 
 ### Known issues
 
-- Lava is drawn as pink noise on some planets; the Battledome is a bit too bright; Orxon shows some white rectangles.
-- Some HUD counters show wrong digits.
-- Two sound commands are not supported yet, and some sound effects are not compared with the original.
-- One intro movie caption is missing.
-- Empty save slots show odd rows.
-- Several challenges are fixed "in scripts" but not yet confirmed by a human playing them (Catacrom's Hoverbike Madness to the finish, the Torval hoverbike, the Lost and Found pit platforms, Sarathos Sprint to the finish). Testing these is very welcome.
-- Co-op and online multiplayer are **not** playable. Their menus work up to difficulty select.
+- Small visual differences are still being hunted: sky banding on Sarathos/Catacrom, missing green strips on the Battledome pads, a missing planet + comet trail on the Catacrom approach, a too-bright green beam on the hub ship pad.
+- Keyboard + mouse: with handheld weapons the game's aim-assist can slow the mouse near enemies (fix in progress). The hovership/hoverbike tilt animation doesn't play when steering with the mouse.
+- Co-op and online multiplayer are **not** playable yet. Local multiplayer maps load.
 - Mods do not load into the Deadlocked port yet.
-- Controls: gamepad and keyboard + mouse both work, but keyboard + mouse is the least tested. See the notes in [docs/PLAYTESTING.md](docs/PLAYTESTING.md).
+- Gamepad and keyboard + mouse both work. See [docs/PLAYTESTING.md](docs/PLAYTESTING.md) for what to test.
 
 ## What you need
 
