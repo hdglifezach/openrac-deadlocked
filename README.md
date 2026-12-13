@@ -38,25 +38,20 @@ It is an early port. Expect bugs; finding them is the point of this hub.
 
 - A PC running **Windows 10 or 11** (64-bit), with a GPU that supports OpenGL 4.1 or Vulkan (NVIDIA recommended; this is what the team tests on, so other vendors are extra useful testers).
 - Your own **Ratchet: Deadlocked NTSC-U disc image** (`.iso`). You must own the game. We cannot and will not help you find one.
-- About **25 GB** of free disk space for the build and the extracted data (the build folder alone is about 5.5 GB, with caches more), and **16 GB RAM** is comfortable.
-- **Git**, **Python 3.11+**, **Visual Studio Build Tools** (the "Desktop development with C++" workload) and **LLVM/Clang**. [docs/BUILD_FROM_DISC.md](docs/BUILD_FROM_DISC.md) lists the exact steps and the check script.
-- Time: the first build takes roughly **15 to 35 minutes**, mostly one single-threaded code-translation step, plus downloading libraries on the first configure. Later builds are quick.
+- About **25 GB** of free disk space to be safe (the finished folder measured 15.9 GB, about 12 GB when your disc image is on the same drive), and **16 GB RAM** is comfortable.
+- **Git**, **Python 3.11+**, **Visual Studio Build Tools** (the "Desktop development with C++" workload) and **LLVM/Clang**. The build script offers to install any that are missing (with WinGet); [docs/BUILD_FROM_DISC.md](docs/BUILD_FROM_DISC.md) has the details.
+- Time: about **40 minutes** the first time (measured end to end: 38 minutes on a throttled 16-thread PC; more if the compilers still have to be installed). Later builds only redo what changed.
 
 ## How to get a playtest build
 
-There is **no download**, and there will not be one: the program contains code that is translated, on your PC, from the code on your own disc, so it cannot legally be handed out. Instead you make your own copy in a few steps, all from your own disc:
+There is **no download of the game**, and there will not be one: the program contains code that is translated, on your PC, from the code on your own disc, so it cannot legally be handed out. Instead this hub builds it for you, from your disc, in one go:
 
-1. Install the prerequisites (see [docs/BUILD_FROM_DISC.md](docs/BUILD_FROM_DISC.md)).
-2. Run the helper script from a PowerShell window:
+1. Download this hub (**Code > Download ZIP**) and unzip it.
+2. Double-click **`Build-From-Disc.cmd`** and pick your disc image (`.iso`) when it asks.
+3. Say **Y** when it offers to install what is missing (Git, Python, Visual Studio Build Tools, LLVM; Windows asks for administrator permission for the last two).
+4. When it finishes, double-click the **Play Deadlocked** shortcut it puts on your Desktop.
 
-   ```powershell
-   git clone https://github.com/hdglifezach/openrac-deadlocked
-   cd openrac-deadlocked
-   powershell -ExecutionPolicy Bypass -File scripts\build-from-disc.ps1 -Iso "D:\path\to\Ratchet Deadlocked.iso"
-   ```
-3. Play with `scripts\play.ps1` (the build script tells you where it put it).
-
-The script only automates the manual steps in [docs/BUILD_FROM_DISC.md](docs/BUILD_FROM_DISC.md), which you can do by hand. It is a first draft and has **not yet been run end to end by someone other than the team**; if it fails, please open an issue with the output.
+The script is `scriptsuild-from-disc.ps1`; [docs/BUILD_FROM_DISC.md](docs/BUILD_FROM_DISC.md) explains every step, the options, the measured time and disk use, how to do it by hand, and fixes for known problems. It was run end to end on the team's PC on 2026-12-13; it has **not yet been run by an outside tester**, so if it fails, please open an issue with the window's text (it is also saved as `build-from-disc.log` in the build folder).
 
 ## How to report bugs
 
