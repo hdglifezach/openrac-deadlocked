@@ -1,0 +1,90 @@
+name: Bug report
+description: Something crashed, got stuck, looks wrong or sounds wrong.
+labels: ["needs-repro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing. **Do not attach save states (`.state`), memory card files, extracted game files, or your disc.** They contain game data. Logs, crash reports, short clips of the bug and a few screenshots of the bug itself are fine. See [docs/PLAYTESTING.md](https://github.com/hdglifezach/openrac-deadlocked/blob/main/docs/PLAYTESTING.md).
+  - type: input
+    id: build
+    attributes:
+      label: Build hash
+      description: The top of `openrac-rac4-ntsc.log` has a line like `openrac 1.2.0, commit 162eb5f7`. Paste the commit.
+      placeholder: "162eb5f7"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Planet and challenge
+      description: Where in the game. Say "menus", "DreadZone station", "Boot Camp" or the planet and challenge name.
+      placeholder: "Torval - Seek and Destroy"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Crash or the window closed
+        - Stuck or soft lock (cannot continue)
+        - Wrong or missing graphics
+        - Wrong or missing sound
+        - Controls or camera
+        - Gameplay differs from the PS2 game
+        - Save or load problem
+        - Performance (low frame rate, stutter)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: What you did just before, what you saw, and what the PS2 game does instead (if you remember).
+    validations:
+      required: true
+  - type: dropdown
+    id: freq
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Often
+        - Once or rarely
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: aids
+    attributes:
+      label: Did you use the test menu (OPENRAC_TEST_MENU / -TestMenu)?
+      options:
+        - "No, normal play"
+        - "Yes, to jump to the place"
+        - "Yes, with god mode or infinite ammo"
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Log and crash report
+      description: Drag in `openrac-rac4-ntsc.log` and the newest file from your `crashes` folder if the game crashed. Mention if you pressed F8 and have a save state (do not attach it).
+  - type: input
+    id: pc
+    attributes:
+      label: Your PC
+      description: Windows version, GPU and driver, controller or keyboard + mouse.
+      placeholder: "Windows 11, RTX 3060 (560.xx), Xbox pad"
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checklist
+      options:
+        - label: I did not attach save states, memory cards, extracted game files or a disc image.
+          required: true
+        - label: I own the game and built this from my own NTSC-U disc.
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live progress tracker
+    url: https://rc.wizhouse.online
+    about: See which planets and challenges are already known to work before reporting.
+  - name: OpenRAC project (not for this fork's bugs)
+    url: https://github.com/OpenRAC/OpenRAC
+    about: The upstream project. Please do not report this fork's Deadlocked bugs there.
