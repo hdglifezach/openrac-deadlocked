@@ -28,8 +28,9 @@ It is an early port. Expect bugs; finding them is the point of this hub.
 
 ### Known issues
 
-- Some gas/smoke clouds draw as flat green sheets (fix in progress). Widescreen effects and an in-game 4:3/16:9 switch are being worked on.
-- Small visual differences are still being hunted: missing green strips on the Battledome pads, a missing planet + comet trail on the Catacrom approach, a too-bright green beam on the hub ship pad.
+- Planet arrivals: the ship can be partly or completely missing and the shot shows the planet's sky instead of space (fix in progress). The Fusion Rifle (sniper) sometimes doesn't hit, and a fall out of the map was reported (being looked at).
+- In 16:9 the HUD sits where it would on a 4:3 screen (not yet at the screen's edges). The Big Sleep's gas haze is close to retail but not exact (characters get a faint green tint).
+- Small visual differences are still being hunted: a missing planet + comet trail on the Catacrom approach, a too-bright green beam on the hub ship pad.
 - Keyboard + mouse: the hovership/hoverbike tilt animation doesn't play when steering with the mouse.
 - Co-op and online multiplayer are **not** playable yet. Local multiplayer maps load.
 - Mods do not load into the Deadlocked port yet.
