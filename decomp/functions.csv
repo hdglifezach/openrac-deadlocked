@@ -537,7 +537,6 @@ func_L05_0046A0A0,Shared level code,level_code,1688,not started
 func_L01_00572EC8,Shared level code,level_code,1688,not started
 func_L01_004EE7E0,Shared level code,level_code,1684,not started
 func_L00_007356C0,Level 00: Multiplayer Menu,level_code,1684,not started
-func_001392AC,main/core.text/0013xxxx,core,1680,not started
 func_L01_00497EC0,Shared level code,level_code,1680,not started
 func_L01_0044C7A8,Shared level code,level_code,1676,not started
 func_L00_005451B8,Level 00: Multiplayer Menu,level_code,1676,not started
@@ -7004,6 +7003,7 @@ func_0012EF00,libgcc/libgcc2,core,1772,matched upstream
 func_L00_006088B8,Shared level code,level_code,1720,matched upstream
 func_00143B60,core/00143B60,core,1704,matched upstream
 func_0015E848,core/0015E848,core,1700,matched upstream
+func_001392AC,main/core.text/0013xxxx,core,1680,matched here (not yet upstream)
 func_L00_005466E8,Level 00: Multiplayer Menu,level_code,1672,matched upstream
 func_L00_00718C60,Level 00: Multiplayer Menu,level_code,1508,matched upstream
 func_01EDD5C8,net/01EDD5C8,core,1500,matched upstream
