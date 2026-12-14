@@ -14,7 +14,7 @@ The port itself is the work of the [OpenRAC](https://github.com/OpenRAC/OpenRAC)
 
 ## Status (honest numbers)
 
-Last checked 2026-12-13. Live view: **[rc.wizhouse.online](https://rc.wizhouse.online)** (planet by planet, checked against the original PS2 game).
+Last checked 2026-12-14. Live view: **[rc.wizhouse.online](https://rc.wizhouse.online)** (planet by planet, checked against the original PS2 game).
 
 | | |
 |---|---|
@@ -23,8 +23,20 @@ Last checked 2026-12-13. Live view: **[rc.wizhouse.online](https://rc.wizhouse.o
 | Planets | 11 of 11 load and play; no known crashes |
 | Platforms | **Windows only** for now. Built and tested on Windows 11 with an NVIDIA card. |
 | Disc | NTSC-U (North America) only: serial `SCUS_974.65`. PAL is not supported yet. |
+| Widescreen | yes: 16:9 by default (the game's own switch; 4:3 with side bars when off). The HUD isn't at the 16:9 edges yet |
+| Controls | gamepad and keyboard + mouse |
+| Co-op | loads and both players move, but **no split screen yet** (player 2 has no view of their own) |
+| Multiplayer | local maps load; matches wait at "Waiting for players". **Online play is not supported** |
+| Mods | not supported yet |
+| Linux / macOS | not yet |
 
 It is an early port. Expect bugs; finding them is the point of this hub.
+
+**Is the game fully decompiled? No - and the port doesn't need it to be.** OpenRAC turns the game's original PS2 code into PC
+code when you build it (that is what the build step does from your disc), and uses decompiled C wherever it exists. So the whole
+game runs today even though only about a quarter of its code is decompiled. The decomp's progress is in
+[decomp/PROGRESS.md](decomp/PROGRESS.md); what works in the port is the table above, and the planet-by-planet view is on
+[rc.wizhouse.online](https://rc.wizhouse.online).
 
 ### Known issues
 
