@@ -28,8 +28,9 @@ It is an early port. Expect bugs; finding them is the point of this hub.
 
 ### Known issues
 
-- Small visual differences are still being hunted: sky banding on Sarathos/Catacrom, missing green strips on the Battledome pads, a missing planet + comet trail on the Catacrom approach, a too-bright green beam on the hub ship pad.
-- Keyboard + mouse: with handheld weapons the game's aim-assist can slow the mouse near enemies (fix in progress). The hovership/hoverbike tilt animation doesn't play when steering with the mouse.
+- Some gas/smoke clouds draw as flat green sheets (fix in progress). Widescreen effects and an in-game 4:3/16:9 switch are being worked on.
+- Small visual differences are still being hunted: missing green strips on the Battledome pads, a missing planet + comet trail on the Catacrom approach, a too-bright green beam on the hub ship pad.
+- Keyboard + mouse: the hovership/hoverbike tilt animation doesn't play when steering with the mouse.
 - Co-op and online multiplayer are **not** playable yet. Local multiplayer maps load.
 - Mods do not load into the Deadlocked port yet.
 - Gamepad and keyboard + mouse both work. See [docs/PLAYTESTING.md](docs/PLAYTESTING.md) for what to test.
