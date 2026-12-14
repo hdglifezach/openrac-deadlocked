@@ -270,7 +270,7 @@ Timed 'disc' {
     }
 }
 if (-not $SkipLevels) {
-    Step '2/4 Exporting the 47 levels from your disc (a few minutes, a few GB, once)'
+    Step '2/4 Exporting the 47 levels from your disc (5 minutes on a fast PC, up to ~70 on a laptop; it may print nothing for a while - let it run)'
     Timed 'levels' {
         $done = Join-Path $destFull 'levels-exported.txt'
         if ((Test-Path $done) -and (Test-Path $levels) -and -not $Update) {
@@ -319,7 +319,7 @@ if ($NoBuild) {
 }
 
 # ---------------------------------------------------------------- 3. build
-Step '3/4 Building the game (first time: about 15 to 40 minutes)'
+Step '3/4 Building the game (first time: about 15 to 40 minutes, over an hour on a laptop)'
 Timed 'build' {
     # Use Visual Studio's own CMake and Ninja, ahead of any other on PATH: a CMake from MSYS2/MinGW/WinLibs downloads
     # with its own certificate list and fails the library downloads ("SSL peer certificate ... status_code: 60").
