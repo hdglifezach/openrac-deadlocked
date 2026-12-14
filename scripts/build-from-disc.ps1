@@ -57,6 +57,12 @@ elseif (-not $PSBoundParameters.ContainsKey('Dest')) {
     } catch { }
 }
 try { New-Item -ItemType Directory -Force (Split-Path $rememberFile) | Out-Null; Set-Content -Path $rememberFile -Value $Dest -Encoding utf8 } catch { }
+# Back up the saves before touching an existing install (an update never deletes them; this is a just-in-case copy).
+$cardsDir = Join-Path $Dest 'cards'
+if (Get-ChildItem $cardsDir -Recurse -File -ErrorAction SilentlyContinue | Select-Object -First 1) {
+    $bk = Join-Path $Dest ('cards_backups\' + (Get-Date -Format 'yyyy-MM-dd_HH-mm-ss') + '_before-update')
+    try { New-Item -ItemType Directory -Force $bk | Out-Null; Copy-Item -Recurse (Join-Path $cardsDir '*') $bk; Write-Host "Saves backed up to $bk" } catch { Write-Host "WARNING: could not back up the saves: $_" -ForegroundColor Yellow }
+}
 # Keep the build's temporary files on the install drive, not in C:'s temp folder.
 try { $tmpDir = Join-Path $Dest 'tmp'; New-Item -ItemType Directory -Force $tmpDir | Out-Null; $env:TEMP = $tmpDir; $env:TMP = $tmpDir; $env:PIP_CACHE_DIR = Join-Path $tmpDir 'pip' } catch { }
 try {

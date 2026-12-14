@@ -35,6 +35,12 @@ It is an early port. Expect bugs; finding them is the point of this hub.
 - Mods do not load into the Deadlocked port yet.
 - Gamepad and keyboard + mouse both work. See [docs/PLAYTESTING.md](docs/PLAYTESTING.md) for what to test.
 
+### Your saves
+
+Your saves (memory cards) live in the `cards` folder of your install and are **kept when you update** (`Build-From-Disc.cmd -Update` never deletes them, and saves from earlier playtest builds load in newer ones).
+
+It should never be needed, but just in case something goes wrong while playing or after an update, there is a save backup: every time you start the game, the cards are copied to `cards_backups\<date_time>` in your install folder (the newest 20 are kept), and the installer makes a `..._before-update` copy before it updates. To go back, close the game and copy a backup's files into `cards`.
+
 ## What you need
 
 - A PC running **Windows 10 or 11** (64-bit), with a GPU that supports OpenGL 4.1 or Vulkan (NVIDIA recommended; this is what the team tests on, so other vendors are extra useful testers).
@@ -53,7 +59,7 @@ There is **no download of the game**, and there will not be one: the program con
 3. Say **Y** when it offers to install what is missing (Git, Python, Visual Studio Build Tools, LLVM; Windows asks for administrator permission for the last two).
 4. When it finishes, double-click the **Play Deadlocked** shortcut it puts on your Desktop.
 
-The script is `scriptsuild-from-disc.ps1`; [docs/BUILD_FROM_DISC.md](docs/BUILD_FROM_DISC.md) explains every step, the options, the measured time and disk use, how to do it by hand, and fixes for known problems. It was run end to end on the team's PC on 2026-12-13; it has **not yet been run by an outside tester**, so if it fails, please open an issue with the window's text (it is also saved as `build-from-disc.log` in the build folder).
+The script is `scripts\build-from-disc.ps1`; [docs/BUILD_FROM_DISC.md](docs/BUILD_FROM_DISC.md) explains every step, the options, the measured time and disk use, how to do it by hand, and fixes for known problems. It was run end to end on the team's PC on 2026-12-13; it has **not yet been run by an outside tester**, so if it fails, please open an issue with the window's text (it is also saved as `build-from-disc.log` in the build folder).
 
 ## How to report bugs
 

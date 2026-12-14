@@ -33,6 +33,16 @@ $cards  = Join-Path $Dest 'cards'
 $states = Join-Path $p.Data 'savestates'
 New-Item -ItemType Directory -Force $cards, $states | Out-Null
 
+# Save backup: before every start, the memory cards are copied to cards_backups\<date_time> (the newest 20 are kept).
+# It should never be needed; it is there in case a save goes wrong while playing or after an update.
+if (Get-ChildItem $cards -Recurse -File -ErrorAction SilentlyContinue | Select-Object -First 1) {
+    $backups = Join-Path $Dest 'cards_backups'
+    $bk = Join-Path $backups (Get-Date -Format 'yyyy-MM-dd_HH-mm-ss')
+    New-Item -ItemType Directory -Force $bk | Out-Null
+    Copy-Item -Recurse (Join-Path $cards '*') $bk
+    Get-ChildItem $backups -Directory | Sort-Object Name -Descending | Select-Object -Skip 20 | Remove-Item -Recurse -Force
+}
+
 # F8 writes a save state (the exact moment of a bug) into this folder.
 $env:OPENRAC_SAVESTATE_HOTKEY_DIR = $states
 if ($TestMenu) { $env:OPENRAC_TEST_MENU = '1' }
@@ -44,6 +54,6 @@ Write-Host "Build commit: $($p.Commit)"
 Write-Host "Log:          $(Join-Path $p.Data 'openrac-rac4-ntsc.log')"
 Write-Host "Crash files:  $(Join-Path $p.Data 'crashes')"
 Write-Host "Save states:  $states   (F8 in the game; do NOT attach them to issues)"
-Write-Host "Saves:        $cards"
+Write-Host "Saves:        $cards   (backed up to cards_backups\ before every start)"
 & $p.Exe @gameArgs
 Write-Host "`nGame closed (exit code $LASTEXITCODE). Report problems at https://github.com/hdglifezach/openrac-deadlocked/issues"
