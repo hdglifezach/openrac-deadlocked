@@ -84,3 +84,6 @@ Much of the debugging, test automation and documentation for this port was done 
 
 ---
 
+
+## Decompilation work
+We also matched some Deadlocked functions for OpenRAC's rac4-decomp - they are in [`decomp/`](decomp/) and offered to the OpenRAC team as-is.
