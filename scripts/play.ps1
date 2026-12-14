@@ -9,14 +9,24 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 
-if (-not $Dest) {
-    # next to this script (the copy in the build folder), else the default build folder
-    $mine = Split-Path -Parent $MyInvocation.MyCommand.Path
-    $Dest = if (Test-Path (Join-Path $mine 'paths.json')) { $mine } else { 'C:\openrac-deadlocked' }
+# next to this script (the copy in the build folder) when -Dest is empty or has no build (e.g. the folder was moved
+# from C: to D: and an old shortcut still names C:), else the default build folder
+$mine = Split-Path -Parent $MyInvocation.MyCommand.Path
+if (-not $Dest -or -not (Test-Path (Join-Path $Dest 'paths.json'))) {
+    $Dest = if (Test-Path (Join-Path $mine 'paths.json')) { $mine } elseif ($Dest) { $Dest } else { 'C:\openrac-deadlocked' }
 }
+$Dest = [IO.Path]::GetFullPath($Dest).TrimEnd([char]92)
 $paths = Join-Path $Dest 'paths.json'
 if (-not (Test-Path $paths)) { throw "No build found in $Dest. Run build-from-disc.ps1 first." }
 $p = Get-Content $paths -Raw | ConvertFrom-Json
+# The folder was moved since the build: point the saved paths at where it is now.
+$oldRoot = if ($p.PSObject.Properties['Root']) { $p.Root } else { $i = $p.Exe.IndexOf('\OpenRAC\port'); if ($i -gt 0) { $p.Exe.Substring(0, $i) } else { $null } }
+if ($oldRoot -and ($oldRoot.TrimEnd([char]92) -ne $Dest)) {
+    foreach ($k in 'Exe', 'Data', 'Levels') {
+        $v = $p.$k
+        if ($v -and -not (Test-Path $v) -and $v.StartsWith($oldRoot, [StringComparison]::OrdinalIgnoreCase)) { $p.$k = $Dest + $v.Substring($oldRoot.TrimEnd([char]92).Length) }
+    }
+}
 if (-not (Test-Path $p.Exe)) { throw "The game is missing: $($p.Exe). Run build-from-disc.ps1 again." }
 
 $cards  = Join-Path $Dest 'cards'

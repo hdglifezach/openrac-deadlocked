@@ -1,4 +1,4 @@
-﻿# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (c) 2026 the openrac-deadlocked contributors
 #
 # Builds the Ratchet: Deadlocked (NTSC-U) PC port on THIS computer from YOUR OWN disc image, in one go:
@@ -36,13 +36,19 @@ param(
 $ErrorActionPreference = 'Continue'
 Set-StrictMode -Version 2
 
-# Where to install: ask with a folder picker unless -Dest was given or an earlier install is found at the default place.
-# (tester request 2026-12-13: "does it always go to C:?")
-if (-not $PSBoundParameters.ContainsKey('Dest') -and -not (Test-Path $Dest)) {
+# Where to install: -Dest if given, else the folder chosen last time (remembered in %LOCALAPPDATA%), else ask with a
+# folder picker - even when an old install from build 1 sits at C:\openrac-deadlocked (tester report 2026-12-14: installed
+# on D: but it still went to C:).
+$rememberFile = Join-Path $env:LOCALAPPDATA 'openrac-deadlocked\install-location.txt'
+$remembered = $null
+if (Test-Path $rememberFile) { $remembered = (Get-Content $rememberFile -TotalCount 1).Trim(); if (-not $remembered -or -not (Test-Path $remembered)) { $remembered = $null } }
+if (-not $PSBoundParameters.ContainsKey('Dest') -and $remembered) { $Dest = $remembered }
+elseif (-not $PSBoundParameters.ContainsKey('Dest')) {
     try {
         Add-Type -AssemblyName System.Windows.Forms
         $fd = New-Object System.Windows.Forms.FolderBrowserDialog
         $fd.Description = 'Where should the game be built? (needs about 25 GB free; a folder "openrac-deadlocked" is made inside it)'
+        if (Test-Path $Dest) { $fd.Description += "`nAn earlier install is at $Dest - pick that folder's drive to keep using it." }
         $fd.ShowNewFolderButton = $true
         $fd.SelectedPath = Split-Path $Dest -Parent
         if ($fd.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK -and $fd.SelectedPath) {
@@ -50,6 +56,9 @@ if (-not $PSBoundParameters.ContainsKey('Dest') -and -not (Test-Path $Dest)) {
         }
     } catch { }
 }
+try { New-Item -ItemType Directory -Force (Split-Path $rememberFile) | Out-Null; Set-Content -Path $rememberFile -Value $Dest -Encoding utf8 } catch { }
+# Keep the build's temporary files on the install drive, not in C:'s temp folder.
+try { $tmpDir = Join-Path $Dest 'tmp'; New-Item -ItemType Directory -Force $tmpDir | Out-Null; $env:TEMP = $tmpDir; $env:TMP = $tmpDir; $env:PIP_CACHE_DIR = Join-Path $tmpDir 'pip' } catch { }
 try {
     $drive = (Split-Path $Dest -Qualifier).TrimEnd(':')
     $freeGB = [int]((Get-PSDrive $drive -ErrorAction Stop).Free / 1GB)
@@ -379,6 +388,16 @@ Timed 'build' {
             }
         }
     }
+    # The install folder was moved (e.g. C: -> D:): CMake refuses a build folder configured at another path, so set it up again.
+    $cacheFile = Join-Path $src 'port\build\release\CMakeCache.txt'
+    if (Test-Path $cacheFile) {
+        $line = Select-String -Path $cacheFile -Pattern '^CMAKE_CACHEFILE_DIR:INTERNAL=(.*)$' | Select-Object -First 1
+        $here2 = [IO.Path]::GetFullPath((Join-Path $src 'port\build\release')).TrimEnd('\')
+        if ($line -and ([IO.Path]::GetFullPath($line.Matches[0].Groups[1].Value.Replace('/', '\')).TrimEnd('\') -ne $here2)) {
+            Warn "The build folder was set up at $($line.Matches[0].Groups[1].Value) (the install was moved); building it again here."
+            Remove-Item -Recurse -Force (Join-Path $src 'port\build\release')
+        }
+    }
     # build_port.py --disc (hostgen reading the disc image directly) is not what the team builds and test with, and
     # stops at this commit (func_0043FC30 signature): build from the program and dumps prepared above instead.
     $cacheFile = Join-Path $src 'port\build\release\CMakeCache.txt'
@@ -405,8 +424,10 @@ if ($builtCommit -and $builtCommit -ne $PinnedCommit) { Warn "The build says it 
 # ---------------------------------------------------------------- 4. play shortcut
 Step '4/4 Play shortcut'
 Copy-Item (Join-Path $here 'play.ps1') (Join-Path $destFull 'play.ps1') -Force
-@{ Exe = $exe; Data = $data; Levels = $levels; Commit = $PinnedCommit; Built = (Get-Date).ToString('s') } |
+@{ Root = $destFull; Exe = $exe; Data = $data; Levels = $levels; Commit = $PinnedCommit; Built = (Get-Date).ToString('s') } |
     ConvertTo-Json | Set-Content -Path (Join-Path $destFull 'paths.json') -Encoding utf8
+# A .cmd next to play.ps1 that finds its own folder: keeps working if the install folder is moved to another drive.
+Set-Content -Path (Join-Path $destFull 'Play Deadlocked.cmd') -Encoding ascii -Value "@echo off`r`npowershell -NoProfile -ExecutionPolicy Bypass -File `"%~dp0play.ps1`" -Dest `"%~dp0.`"`r`n"
 $shell = New-Object -ComObject WScript.Shell
 $targets = @(Join-Path $destFull 'Play Deadlocked.lnk')
 if (-not $NoDesktopShortcut) { $targets += (Join-Path ([Environment]::GetFolderPath('Desktop')) 'Play Deadlocked (OpenRAC).lnk') }
