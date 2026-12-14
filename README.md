@@ -1,16 +1,21 @@
-# OpenRAC Deadlocked: Playtest Hub
+# Ratchet: Deadlocked PC - unofficial recomp playtest hub
 
 > [!IMPORTANT]
-> **THIS IS ONLY FOR TESTING.** This repo exists so people can playtest Deadlocked and report bugs while the work is being finished. **The goal all along has been for this to be merged into the real [OpenRAC](https://git.openrac.dev) project** - it is not a replacement for it, a competing release, or a claim on their work.
+> **Unofficial and not part of OpenRAC.** This is a fan-made **recompilation (recomp)** of *Ratchet: Deadlocked*: when you build
+> it, the game's original PS2 program from your disc is translated into PC code. It is **not** a decompiled port, and the
+> OpenRAC team has nothing to do with it and does not endorse it - please don't report its bugs to them.
 >
-> **All credit for OpenRAC goes to the OpenRAC team and its contributors.** The port, the tools and the launcher are theirs (GPL-3.0); this playtest build only adds Deadlocked fixes on top of a fork of their code, and every change is public at [hdglifezach/OpenRAC](https://github.com/hdglifezach/OpenRAC). If you want Ratchet & Clank on PC, follow and support **[OpenRAC](https://git.openrac.dev)** ([GitHub mirror](https://github.com/OpenRAC/OpenRAC)). Once Deadlocked lands there, use their version - this test build will point to it.
+> It is built with OpenRAC's open-source tools (GPL-3.0) on a fork of their code, so the credit for those tools is theirs; every
+> change made here is public at [hdglifezach/OpenRAC](https://github.com/hdglifezach/OpenRAC). Separately, we also work on the
+> **decompilation** (turning the game's code back into readable C): our matched functions and how far the decomp is
+> (about a quarter of the code) are in [decomp/PROGRESS.md](decomp/PROGRESS.md).
 
-**An unofficial, fan-made native PC port of *Ratchet: Deadlocked* (PS2, 2005) that needs your own disc. This is where playtesters get set up and report bugs.**
+**An unofficial, fan-made PC recomp of *Ratchet: Deadlocked* (PS2, 2005) that needs your own disc. This is where playtesters get set up and report bugs.**
 
 > This is a hub for testing, not a copy of the game or of its source. It holds **no game files, no game code and no builds**.
 > You build the game on your own PC, from your own legally owned *Ratchet: Deadlocked* (NTSC-U, `SCUS_974.65`) disc image.
 
-The port itself is the work of the [OpenRAC](https://github.com/OpenRAC/OpenRAC) project and its contributors. This hub tracks one branch of a fork of it that is aimed at making Deadlocked playable. Nothing here is endorsed by OpenRAC; please do not report this fork's bugs to the OpenRAC project.
+The tools it is built with come from the [OpenRAC](https://github.com/OpenRAC/OpenRAC) project; the Deadlocked recomp work on top of them (the branch `rac4-bootcamp-wip` of a fork) is done here and is not part of OpenRAC. Nothing here is endorsed by OpenRAC; please do not report this fork's bugs to the OpenRAC project.
 
 ## Status (honest numbers)
 
