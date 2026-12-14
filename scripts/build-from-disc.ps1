@@ -279,6 +279,12 @@ Timed 'source' {
 Step '2/4 Unpacking and checking your disc'
 Timed 'disc' {
     $info = Join-Path $data 'iso_data\rac4\buildinfo.json'
+    # A half-finished earlier unpack (or an antivirus that removed the game program) leaves buildinfo.json without
+    # SCUS_974.65: unpack again instead of stopping later. (playtester issue #1, 2026-12-14)
+    if ((Test-Path $info) -and -not (Test-Path (Join-Path $data 'iso_data\rac4\SCUS_974.65'))) {
+        Info 'The earlier unpack is incomplete (the game program is missing) - unpacking your disc again.'
+        Remove-Item -LiteralPath (Join-Path $data 'iso_data') -Recurse -Force -ErrorAction SilentlyContinue
+    }
     if ((Test-Path $info) -and -not $Update) {
         Info "Already unpacked ($info). Delete the data folder to unpack again."
     } else {
@@ -314,7 +320,7 @@ Timed 'programs' {
     New-Item -ItemType Directory -Force $baserom | Out-Null
     $elf = Join-Path $baserom 'SCUS_974.65.elf'
     $unpacked = Join-Path $data 'iso_data\rac4\SCUS_974.65'   # extractor.py: the game's ELF unpacked from the loader
-    if (-not (Test-Path $unpacked)) { Fail "The unpacked game program is missing ($unpacked). Delete the data folder and run this again." }
+    if (-not (Test-Path $unpacked)) { Fail "The unpacked game program is missing ($unpacked) right after unpacking your disc. Usually an antivirus (Windows Defender) removed it: check Windows Security > Protection history, allow the file, add $destFull to the exclusions, delete the data folder and run this again. Also make sure the disc image is Ratchet: Deadlocked NTSC-U (SCUS-97465)." }
     Copy-Item -LiteralPath $unpacked -Destination $elf -Force
     $cfg = Get-Content (Join-Path $src 'port\game\rac4-ntsc\hostgen.json') -Raw | ConvertFrom-Json
     $want = @($cfg.asm.retail.make_dump.levels)
