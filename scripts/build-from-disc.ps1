@@ -75,7 +75,7 @@ try {
 # The exact source this hub was tested with. Bump it (and note it in the README) when testers should move to a new build.
 $ForkUrl      = 'https://github.com/hdglifezach/OpenRAC.git'
 $Branch       = 'rac4-bootcamp-wip'
-$PinnedCommit = '8e77c6db3e6c0c444755bdc48cfb4f4d21cc4cb8'
+$PinnedCommit = '03652791e3889ee6e578bc8481776f93bebdcd28'
 $NeedFreeGb   = 25
 
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path

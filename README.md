@@ -28,7 +28,7 @@ Last checked 2026-12-14. Live view: **[rc.wizhouse.online](https://rc.wizhouse.o
 | Planets | 11 of 11 load and play; no known crashes |
 | Platforms | **Windows only** for now. Built and tested on Windows 11 with an NVIDIA card. |
 | Disc | NTSC-U (North America) only: serial `SCUS_974.65`. PAL is not supported yet. |
-| Widescreen | yes: 16:9 by default (the game's own switch; 4:3 with side bars when off). The HUD isn't at the 16:9 edges yet |
+| Widescreen | yes: 16:9 by default (the game's own switch; 4:3 with side bars when off), HUD at the screen edges |
 | Controls | gamepad and keyboard + mouse |
 | Co-op | loads and both players move, but **no split screen yet** (player 2 has no view of their own) |
 | Multiplayer | local maps load; matches wait at "Waiting for players". **Online play is not supported** |
@@ -57,9 +57,9 @@ playable. It is all public (GPL) and meant to go back into OpenRAC.
 
 ### Known issues
 
-- Planet arrivals: the ship can be partly or completely missing and the shot shows the planet's sky instead of space (fix in progress). The Fusion Rifle (sniper) sometimes doesn't hit, and a fall out of the map was reported (being looked at).
-- In 16:9 the HUD sits where it would on a 4:3 screen (not yet at the screen's edges). The Big Sleep's gas haze is close to retail but not exact (characters get a faint green tint).
-- Small visual differences are still being hunted: a missing planet + comet trail on the Catacrom approach, a too-bright green beam on the hub ship pad.
+- Ratchet's head can be missing seen from behind while holding the Anti-Matter (Fusion) rifle (being checked against the PS2 game). A fall out of the map on Kronos was reported but could not be reproduced - if it happens to you, say which challenge/spot and whether Ratchet respawned.
+- The space shot between planets doesn't show the destination planet yet. The Big Sleep's gas haze is close to retail but not exact (characters get a faint green tint).
+- Small visual differences are still being hunted: a too-bright green beam on the hub ship pad.
 - Keyboard + mouse: the hovership/hoverbike tilt animation doesn't play when steering with the mouse.
 - Co-op and online multiplayer are **not** playable yet. Local multiplayer maps load.
 - Mods do not load into the Deadlocked port yet.
