@@ -38,6 +38,18 @@ game runs today even though only about a quarter of its code is decompiled. The 
 [decomp/PROGRESS.md](decomp/PROGRESS.md); what works in the port is the table above, and the planet-by-planet view is on
 [rc.wizhouse.online](https://rc.wizhouse.online).
 
+### This fork vs. OpenRAC's own Deadlocked port
+
+| | OpenRAC `develop` (checked 2026-12-14) | this playtest fork (`rac4-bootcamp-wip`) |
+|---|---|---|
+| How far the game gets | main menu draws and answers the pad; "gameplay is not reached" (its own README) | the whole campaign to the credits, all 88 challenges, all 11 planets |
+| Sound, movies, 3D menus | not done yet | yes |
+| Port code for Deadlocked | 14 files | 28 files, ~22,000 more lines (plus shared renderer/sound fixes) |
+| Decomp (rac4-decomp) | the same decomp for both: about 26% of the code - see [decomp/PROGRESS.md](decomp/PROGRESS.md) | + ~110 extra matched functions in [decomp/](decomp/) |
+
+Both build the game from the original code the same way (OpenRAC's hostgen); the fork adds the fixes that get Deadlocked
+playable. It is all public (GPL) and meant to go back into OpenRAC.
+
 ### Known issues
 
 - Planet arrivals: the ship can be partly or completely missing and the shot shows the planet's sky instead of space (fix in progress). The Fusion Rifle (sniper) sometimes doesn't hit, and a fall out of the map was reported (being looked at).
