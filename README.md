@@ -94,4 +94,4 @@ Much of the debugging, test automation and documentation for this port was done 
 
 
 ## Decompilation work
-We also matched some Deadlocked functions for OpenRAC's rac4-decomp - they are in [`decomp/`](decomp/) and offered to the OpenRAC team as-is.
+We also matched some Deadlocked functions for OpenRAC's rac4-decomp - they are in [`decomp/`](decomp/) and offered to the OpenRAC team as-is. **How far is the decomp?** See [decomp/PROGRESS.md](decomp/PROGRESS.md): what rac4-decomp has matched, what we matched on top, what is left (about a quarter of the code is matched), and [decomp/functions.csv](decomp/functions.csv) with every function's status.

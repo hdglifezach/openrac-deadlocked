@@ -10,3 +10,5 @@ function hasn't been done there since). Each file names its function; compile fl
 
 Made with AI assistance (Claude, Gemini), each match checked with the decomp's own `try_func` tool. No game data is included.
 Licence: MIT, the same as rac4-decomp.
+
+**Progress:** [PROGRESS.md](PROGRESS.md) compares rac4-decomp's own progress report with the matches here (how much is done, what is left, the biggest functions still to do), and [functions.csv](functions.csv) lists every function with its status.
