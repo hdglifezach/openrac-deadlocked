@@ -2999,7 +2999,6 @@ func_0046F998,main/.text/0046xxxx,core,404,not started
 func_00522438,main/.text/0052xxxx,core,404,not started
 func_0052F450,main/.text/0052xxxx,core,404,not started
 func_0012D28C,main/core.text/0012xxxx,core,404,not started
-func_0013834C,main/core.text/0013xxxx,core,404,not started
 func_0014D5A0,main/core.text/0014xxxx,core,404,not started
 func_01EB8608,main/net.text/01EBxxxx,core,404,not started
 func_01ED1188,main/net.text/01EDxxxx,core,404,not started
@@ -3943,7 +3942,6 @@ func_004AC7F0,main/.text/004Axxxx,core,236,not started
 func_004E0058,main/.text/004Exxxx,core,236,not started
 func_00501BC8,main/.text/0050xxxx,core,236,not started
 func_0011A1F0,main/core.text/0011xxxx,core,236,not started
-func_00138C84,main/core.text/0013xxxx,core,236,not started
 func_0013F0D8,main/core.text/0013xxxx,core,236,not started
 func_01EC0490,main/net.text/01ECxxxx,core,236,not started
 func_L01_003EEA20,Shared level code,level_code,236,not started
@@ -4107,7 +4105,6 @@ func_L15_004DFDB8,Level 15: Control Level (and 35),level_code,216,not started
 func_L15_004E3428,Level 15: Control Level (and 35),level_code,216,not started
 func_004208B0,main/.text/0042xxxx,core,212,not started
 func_00525040,main/.text/0052xxxx,core,212,not started
-func_001381B4,main/core.text/0013xxxx,core,212,not started
 func_0013FD18,main/core.text/0013xxxx,core,212,not started
 func_001438B0,main/core.text/0014xxxx,core,212,not started
 func_00147738,main/core.text/0014xxxx,core,212,not started
@@ -4143,7 +4140,6 @@ func_L00_005186DC,Level 00: Multiplayer Menu,level_code,208,not started
 func_L00_0070C7F0,Level 00: Multiplayer Menu,level_code,208,not started
 func_L00_00717CC8,Level 00: Multiplayer Menu,level_code,208,not started
 func_003FE5F0,main/.text/003Fxxxx,core,204,not started
-func_004E7450,main/.text/004Exxxx,core,204,not started
 func_004EB2B8,main/.text/004Exxxx,core,204,not started
 func_00524E70,main/.text/0052xxxx,core,204,not started
 func_00545778,main/.text/0054xxxx,core,204,not started
@@ -4231,7 +4227,6 @@ func_004DDAF8,main/.text/004Dxxxx,core,192,not started
 func_004FF090,main/.text/004Fxxxx,core,192,not started
 func_0053C800,main/.text/0053xxxx,core,192,not started
 func_00136EB0,main/core.text/0013xxxx,core,192,not started
-func_00138914,main/core.text/0013xxxx,core,192,not started
 func_0013F1C8,main/core.text/0013xxxx,core,192,not started
 func_00148348,main/core.text/0014xxxx,core,192,not started
 func_00159DE0,main/core.text/0015xxxx,core,192,not started
@@ -4265,7 +4260,6 @@ func_0054B2B8,main/.text/0054xxxx,core,188,not started
 func_00128250,main/core.text/0012xxxx,core,188,not started
 func_001488B8,main/core.text/0014xxxx,core,188,not started
 func_0014DDC0,main/core.text/0014xxxx,core,188,not started
-func_001593C8,main/core.text/0015xxxx,core,188,not started
 func_01EC64C8,main/net.text/01ECxxxx,core,188,not started
 func_01EDB980,main/net.text/01EDxxxx,core,188,not started
 func_L01_00427140,Shared level code,level_code,188,not started
@@ -4413,7 +4407,6 @@ func_0046DC80,main/.text/0046xxxx,core,168,not started
 func_00474E20,main/.text/0047xxxx,core,168,not started
 func_0047AA40,main/.text/0047xxxx,core,168,not started
 func_00488C98,main/.text/0048xxxx,core,168,not started
-func_0048AFF8,main/.text/0048xxxx,core,168,not started
 func_004DDA50,main/.text/004Dxxxx,core,168,not started
 func_004DF848,main/.text/004Dxxxx,core,168,not started
 func_004FE350,main/.text/004Fxxxx,core,168,not started
@@ -7644,6 +7637,7 @@ func_004790E8,game/004790E8,core,404,matched upstream
 func_0047BA40,game/0047BA40,core,404,matched upstream
 func_004F1950,game/004F1950,core,404,matched upstream
 func_00127E70,main/core.text/0012xxxx,core,404,matched here (not yet upstream)
+func_0013834C,main/core.text/0013xxxx,core,404,matched here (not yet upstream)
 func_L01_003D6920,Shared level code,level_code,404,matched upstream
 func_L00_005B0C50,Shared level code,level_code,404,matched upstream
 func_L00_00614D70,Shared level code,level_code,404,matched upstream
@@ -8825,6 +8819,7 @@ func_01F00D68,net/01F00D68,core,236,matched upstream
 func_01F06BE8,net/01F06BE8,core,236,matched upstream
 func_00489278,main/.text/0048xxxx,core,236,matched here (not yet upstream)
 func_004B2520,main/.text/004Bxxxx,core,236,partly matched upstream (96%)
+func_00138C84,main/core.text/0013xxxx,core,236,matched here (not yet upstream)
 func_L01_004281E8,Shared level code,level_code,236,matched upstream
 func_L01_00428770,Shared level code,level_code,236,matched upstream
 func_L01_0049B570,Shared level code,level_code,236,matched upstream
@@ -9181,6 +9176,7 @@ func_01EBA2B0,net/01EBA2B0,core,212,matched upstream
 func_01EBA680,net/01EBA680,core,212,matched upstream
 func_01EF5700,net/01EF5700,core,212,matched upstream
 func_01EFAA2C,net/01EFAA2C,core,212,matched upstream
+func_001381B4,main/core.text/0013xxxx,core,212,matched here (not yet upstream)
 func_01EC6650,main/net.text/01ECxxxx,core,212,partly matched upstream (94%)
 func_L01_0043A8C8,Shared level code,level_code,212,matched upstream
 func_L01_0044E730,Shared level code,level_code,212,matched upstream
@@ -9296,6 +9292,7 @@ func_01EEF28C,net/01EEF28C,core,204,matched upstream
 func_01EF681C,net/01EF681C,core,204,matched upstream
 func_01EFAFCC,net/01EFAFCC,core,204,matched upstream
 func_01F0C558,net/01F0C558,core,204,matched upstream
+func_004E7450,main/.text/004Exxxx,core,204,matched here (not yet upstream)
 func_L01_0045A2D0,Shared level code,level_code,204,matched upstream
 func_L05_00492038,Shared level code,level_code,204,matched upstream
 func_L01_004DDB28,Shared level code,level_code,204,matched upstream
@@ -9535,6 +9532,7 @@ func_01F06188,net/01F06188,core,192,matched upstream
 func_01F06248,net/01F06248,core,192,matched upstream
 func_00491AC0,main/.text/0049xxxx,core,192,partly matched upstream (89%)
 func_004EA6D0,main/.text/004Exxxx,core,192,partly matched upstream (41%)
+func_00138914,main/core.text/0013xxxx,core,192,matched here (not yet upstream)
 func_01EEBC70,main/net.text/01EExxxx,core,192,partly matched upstream (85%)
 func_01F06034,main/net.text/01F0xxxx,core,192,partly matched upstream (97%)
 func_L02_003C5FD0,Shared level code,level_code,192,matched upstream
@@ -9609,6 +9607,7 @@ func_01F0574C,net/01F0574C,core,188,matched upstream
 func_004BF658,main/.text/004Bxxxx,core,188,partly matched upstream (98%)
 func_004BF718,main/.text/004Bxxxx,core,188,partly matched upstream (98%)
 func_001260B0,main/core.text/0012xxxx,core,188,partly matched upstream (93%)
+func_001593C8,main/core.text/0015xxxx,core,188,matched here (not yet upstream)
 func_01F05F30,main/net.text/01F0xxxx,core,188,partly matched upstream (95%)
 func_L02_003C5F10,Shared level code,level_code,188,matched upstream
 func_L01_004AC568,Shared level code,level_code,188,matched upstream
@@ -9969,6 +9968,7 @@ func_01F004CC,net/01F004CC,core,168,matched upstream
 func_01F020DC,net/01F020DC,core,168,matched upstream
 func_01F0B3D0,net/01F0B3D0,core,168,matched upstream
 func_01F0B898,net/01F0B898,core,168,matched upstream
+func_0048AFF8,main/.text/0048xxxx,core,168,matched here (not yet upstream)
 func_00512F70,main/.text/0051xxxx,core,168,partly matched upstream (92%)
 func_0011C798,main/core.text/0011xxxx,core,168,partly matched upstream (89%)
 func_L01_0043AF78,Shared level code,level_code,168,matched upstream
