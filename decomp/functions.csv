@@ -6301,7 +6301,6 @@ func_0049A8D0,main/.text/0049xxxx,core,4,not started
 func_0049B140,main/.text/0049xxxx,core,4,not started
 func_0049B5D8,main/.text/0049xxxx,core,4,not started
 func_0049B648,main/.text/0049xxxx,core,4,not started
-func_0049B800,main/.text/0049xxxx,core,4,not started
 func_0049E040,main/.text/0049xxxx,core,4,not started
 func_004A0B60,main/.text/004Axxxx,core,4,not started
 func_004A1A70,main/.text/004Axxxx,core,4,not started
@@ -18363,6 +18362,7 @@ func_L01_006BC990,Level 01: Dreadzone Station (and 21),level_code,8,matched upst
 func_L08_0065FA40,Level 08: Mining Facility (and 28),level_code,8,matched upstream
 func_L15_00518658,Level 15: Control Level (and 35),level_code,8,matched upstream
 func_L41_0059F768,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,8,matched upstream
+func_0049B800,main/.text/0049xxxx,core,4,matched here (not yet upstream)
 func_004D0828,main/.text/004Dxxxx,core,4,matched here (not yet upstream)
 func_004D09D8,main/.text/004Dxxxx,core,4,matched here (not yet upstream)
 func_004D3398,main/.text/004Dxxxx,core,4,matched here (not yet upstream)
