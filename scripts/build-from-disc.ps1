@@ -36,6 +36,27 @@ param(
 $ErrorActionPreference = 'Continue'
 Set-StrictMode -Version 2
 
+# Where to install: ask with a folder picker unless -Dest was given or an earlier install is found at the default place.
+# (tester request 2026-12-13: "does it always go to C:?")
+if (-not $PSBoundParameters.ContainsKey('Dest') -and -not (Test-Path $Dest)) {
+    try {
+        Add-Type -AssemblyName System.Windows.Forms
+        $fd = New-Object System.Windows.Forms.FolderBrowserDialog
+        $fd.Description = 'Where should the game be built? (needs about 25 GB free; a folder "openrac-deadlocked" is made inside it)'
+        $fd.ShowNewFolderButton = $true
+        $fd.SelectedPath = Split-Path $Dest -Parent
+        if ($fd.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK -and $fd.SelectedPath) {
+            $Dest = if ((Split-Path $fd.SelectedPath -Leaf) -eq 'openrac-deadlocked') { $fd.SelectedPath } else { Join-Path $fd.SelectedPath 'openrac-deadlocked' }
+        }
+    } catch { }
+}
+try {
+    $drive = (Split-Path $Dest -Qualifier).TrimEnd(':')
+    $freeGB = [int]((Get-PSDrive $drive -ErrorAction Stop).Free / 1GB)
+    Write-Host "Installing to $Dest ($freeGB GB free on ${drive}:)"
+    if ($freeGB -lt 25) { Write-Host "WARNING: about 25 GB are needed; ${drive}: has $freeGB GB free. Run again with -Dest on another drive if it fails." -ForegroundColor Yellow }
+} catch { Write-Host "Installing to $Dest" }
+
 # The exact source this hub was tested with. Bump it (and note it in the README) when testers should move to a new build.
 $ForkUrl      = 'https://github.com/hdglifezach/OpenRAC.git'
 $Branch       = 'rac4-bootcamp-wip'

@@ -40,6 +40,7 @@ It is an early port. Expect bugs; finding them is the point of this hub.
 - Your own **Ratchet: Deadlocked NTSC-U disc image** (`.iso`). You must own the game. We cannot and will not help you find one.
 - About **25 GB** of free disk space to be safe (the finished folder measured 15.9 GB, about 12 GB when your disc image is on the same drive), and **16 GB RAM** is comfortable.
 - **Git**, **Python 3.11+**, **Visual Studio Build Tools** (the "Desktop development with C++" workload) and **LLVM/Clang**. The build script offers to install any that are missing (with WinGet); [docs/BUILD_FROM_DISC.md](docs/BUILD_FROM_DISC.md) has the details.
+- Install location: it **asks where to install** (folder picker, any drive; it makes an `openrac-deadlocked` folder there). Needs about 25 GB free.
 - Time, first time only: about **40 minutes** on a fast desktop, **2 to 2.5 hours on a laptop** (measured: 149 min on an i7-1165G7 laptop with Intel graphics; it ran at 46 fps). Later starts are instant. The level export and the compile can print nothing for 10-20 minutes - that's normal, let it run.
 
 ## How to get a playtest build
