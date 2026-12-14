@@ -1,5 +1,10 @@
 # OpenRAC Deadlocked: Playtest Hub
 
+> [!IMPORTANT]
+> **THIS IS ONLY FOR TESTING.** This repo exists so people can playtest Deadlocked and report bugs while the work is being finished. **The goal all along has been for this to be merged into the real [OpenRAC](https://git.openrac.dev) project** - it is not a replacement for it, a competing release, or a claim on their work.
+>
+> **All credit for OpenRAC goes to the OpenRAC team and its contributors.** The port, the tools and the launcher are theirs (GPL-3.0); this playtest build only adds Deadlocked fixes on top of a fork of their code, and every change is public at [hdglifezach/OpenRAC](https://github.com/hdglifezach/OpenRAC). If you want Ratchet & Clank on PC, follow and support **[OpenRAC](https://git.openrac.dev)** ([GitHub mirror](https://github.com/OpenRAC/OpenRAC)). Once Deadlocked lands there, use their version - this test build will point to it.
+
 **An unofficial, fan-made native PC port of *Ratchet: Deadlocked* (PS2, 2005) that needs your own disc. This is where playtesters get set up and report bugs.**
 
 > This is a hub for testing, not a copy of the game or of its source. It holds **no game files, no game code and no builds**.
