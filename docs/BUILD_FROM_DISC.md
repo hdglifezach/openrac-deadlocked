@@ -9,7 +9,7 @@
 
 1. Download this hub (**Code > Download ZIP**, or `git clone`) and unzip it anywhere.
 2. Double-click **`Build-From-Disc.cmd`**.
-3. Pick your *Ratchet: Deadlocked* NTSC-U disc image (`.iso`) when it asks.
+3. Pick your *Ratchet: Deadlocked* NTSC-U disc image when it asks: the `.iso`, or the `.zip` / `.7z` / `.rar` it came in (the installer takes the `.iso` out for you).
 4. Answer **Y** when it offers to install something that is missing (Git, Python, Visual Studio Build Tools, LLVM).
    Windows asks for administrator permission for Build Tools and LLVM.
 5. Wait (see [Time](#time)). At the end there is a **Play Deadlocked** shortcut on your Desktop and in the build folder.

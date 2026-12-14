@@ -227,12 +227,27 @@ if (-not $Iso) {
     Add-Type -AssemblyName System.Windows.Forms
     $dlg = New-Object System.Windows.Forms.OpenFileDialog
     $dlg.Title = 'Pick your Ratchet: Deadlocked (NTSC-U, SCUS-97465) disc image'
-    $dlg.Filter = 'Disc images (*.iso)|*.iso|All files (*.*)|*.*'
+    $dlg.Filter = 'Disc image or archive (*.iso;*.zip;*.7z;*.rar)|*.iso;*.zip;*.7z;*.rar|All files (*.*)|*.*'
     if ($dlg.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) { Fail 'No disc image picked.' }
     $Iso = $dlg.FileName
 }
 if (-not (Test-Path -LiteralPath $Iso -PathType Leaf)) { Fail "Disc image not found: $Iso" }
 $Iso = (Resolve-Path -LiteralPath $Iso).Path
+# A disc image that came zipped (.zip/.7z/.rar): take the .iso out of it first. Windows' own tar (bsdtar) reads all three.
+if ([IO.Path]::GetExtension($Iso).ToLower() -in '.zip', '.7z', '.rar') {
+    $unz = Join-Path $destFull 'disc_from_archive'
+    $inside = Get-ChildItem -LiteralPath $unz -Recurse -Filter *.iso -ErrorAction SilentlyContinue | Sort-Object Length -Descending | Select-Object -First 1
+    if (-not $inside) {
+        New-Item -ItemType Directory -Force $unz | Out-Null
+        Info "Taking the disc image out of $([IO.Path]::GetFileName($Iso)) (a few minutes)"
+        & tar.exe -xf $Iso -C $unz
+        if ($LASTEXITCODE -ne 0) { Fail "Could not open $Iso. Extract the .iso from it yourself (7-Zip), then pick the .iso." }
+        $inside = Get-ChildItem -LiteralPath $unz -Recurse -Filter *.iso | Sort-Object Length -Descending | Select-Object -First 1
+    }
+    if (-not $inside) { Fail "No .iso inside $Iso. Only a whole .iso disc image works (not .bin/.cue, .chd or loose files)." }
+    $Iso = $inside.FullName
+}
+if ([IO.Path]::GetExtension($Iso).ToLower() -ne '.iso') { Info "Note: '$([IO.Path]::GetFileName($Iso))' is not an .iso - if step 2 refuses it, convert/extract it to a plain .iso first." }
 $isoGb = [math]::Round((Get-Item -LiteralPath $Iso).Length / 1GB, 2)
 Info "Disc image: $Iso ($isoGb GB). Its files are checked against the known NTSC-U disc in step 2."
 

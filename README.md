@@ -48,7 +48,7 @@ It is an early port. Expect bugs; finding them is the point of this hub.
 There is **no download of the game**, and there will not be one: the program contains code that is translated, on your PC, from the code on your own disc, so it cannot legally be handed out. Instead this hub builds it for you, from your disc, in one go:
 
 1. Download this hub (**Code > Download ZIP**) and unzip it.
-2. Double-click **`Build-From-Disc.cmd`** and pick your disc image (`.iso`) when it asks.
+2. Double-click **`Build-From-Disc.cmd`** and pick your disc image when it asks - the `.iso`, or the `.zip` / `.7z` / `.rar` it came in.
 3. Say **Y** when it offers to install what is missing (Git, Python, Visual Studio Build Tools, LLVM; Windows asks for administrator permission for the last two).
 4. When it finishes, double-click the **Play Deadlocked** shortcut it puts on your Desktop.
 
