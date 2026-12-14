@@ -83,4 +83,3 @@ Much of the debugging, test automation and documentation for this port was done 
 
 ---
 
-Like the project? Chip in to keep the work going: [shop.wizhouse.online/donate](https://shop.wizhouse.online/donate)
