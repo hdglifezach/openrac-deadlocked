@@ -3408,7 +3408,6 @@ func_004337B0,main/.text/0043xxxx,core,324,not started
 func_0046C448,main/.text/0046xxxx,core,324,not started
 func_00475988,main/.text/0047xxxx,core,324,not started
 func_0011AB04,main/core.text/0011xxxx,core,324,not started
-func_00138FEC,main/core.text/0013xxxx,core,324,not started
 func_0014E1E8,main/core.text/0014xxxx,core,324,not started
 func_01EAC688,main/net.text/01EAxxxx,core,324,not started
 func_01EC87E8,main/net.text/01ECxxxx,core,324,not started
@@ -4140,7 +4139,6 @@ func_004EB2B8,main/.text/004Exxxx,core,204,not started
 func_00524E70,main/.text/0052xxxx,core,204,not started
 func_00545778,main/.text/0054xxxx,core,204,not started
 func_00122A28,main/core.text/0012xxxx,core,204,not started
-func_0012A090,main/core.text/0012xxxx,core,204,not started
 func_0013AB98,main/core.text/0013xxxx,core,204,not started
 func_0013AD98,main/core.text/0013xxxx,core,204,not started
 func_0013F5D0,main/core.text/0013xxxx,core,204,not started
@@ -8056,6 +8054,7 @@ func_01EDB478,net/01EDB478,core,324,matched upstream
 func_01EE57E4,net/01EE57E4,core,324,matched upstream
 func_01EFA484,net/01EFA484,core,324,matched upstream
 func_004E49D0,overlays/shared/L00_006704C8,core,324,matched upstream
+func_00138FEC,main/core.text/0013xxxx,core,324,matched here (not yet upstream)
 func_L01_00465D20,Shared level code,level_code,324,matched here (not yet upstream)
 func_L01_004891A8,Shared level code,level_code,324,matched upstream
 func_L01_00494D08,Shared level code,level_code,324,matched upstream
@@ -9266,6 +9265,7 @@ func_01EF681C,net/01EF681C,core,204,matched upstream
 func_01EFAFCC,net/01EFAFCC,core,204,matched upstream
 func_01F0C558,net/01F0C558,core,204,matched upstream
 func_004E7450,main/.text/004Exxxx,core,204,matched here (not yet upstream)
+func_0012A090,main/core.text/0012xxxx,core,204,matched here (not yet upstream)
 func_L01_0045A2D0,Shared level code,level_code,204,matched upstream
 func_L05_00492038,Shared level code,level_code,204,matched upstream
 func_L01_004DDB28,Shared level code,level_code,204,matched upstream
