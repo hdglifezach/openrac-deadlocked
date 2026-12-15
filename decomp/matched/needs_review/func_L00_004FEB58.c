@@ -1,5 +1,5 @@
 /* cflags: @ee29 @eeas -O2 -G8 -fno-strict-aliasing */
-/* NOTE: UYA twin port: rac3 func_L39_004C2D60 (L39) via speedup/port_full.py; names from relocations vs retail. */ Catalogue range starts 8 bytes early (previous function epilogue delay slot + nop: addiu sp + nop), ignored.
+/* NOTE: UYA twin port: rac3 func_L39_004C2D60 (L39) via speedup/port_full.py; names from relocations vs retail. Catalogue range starts 8 bytes early (previous function epilogue delay slot + nop: addiu sp + nop), ignored. */
 
 typedef struct {
     u8 pad0[0x10C];

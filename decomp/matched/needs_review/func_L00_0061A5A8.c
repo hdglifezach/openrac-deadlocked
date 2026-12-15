@@ -1,5 +1,5 @@
 /* cflags: -mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division */
-/* NOTE: UYA twin port: rac3 func_L01_00474328 (L01) via speedup/port_full.py; names from relocations vs retail. */ Catalogue range starts 8 bytes early (previous function epilogue delay slot + nop: addiu sp + nop), ignored.
+/* NOTE: UYA twin port: rac3 func_L01_00474328 (L01) via speedup/port_full.py; names from relocations vs retail. Catalogue range starts 8 bytes early (previous function epilogue delay slot + nop: addiu sp + nop), ignored. */
 
 #include "vu0.h"
 extern s32 func_L00_005BC9B8(void *);

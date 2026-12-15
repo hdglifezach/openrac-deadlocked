@@ -1,5 +1,5 @@
 /* cflags: -O2 -G8 -fopt-stack -mno-check-zero-division -mno-split-addresses */
-/* NOTE: UYA twin port: rac3 func_L39_0066CB28 (L39) via speedup/port_full.py; names from relocations vs retail. */ Catalogue range starts 8 bytes early (previous function epilogue delay slot + nop: addiu sp + nop), ignored.
+/* NOTE: UYA twin port: rac3 func_L39_0066CB28 (L39) via speedup/port_full.py; names from relocations vs retail. Catalogue range starts 8 bytes early (previous function epilogue delay slot + nop: addiu sp + nop), ignored. */
 
 typedef struct {
     u8 p0[0x18]; s32 w18; s16 h1C; u8 p1e[2]; s32 w20; s32 w24; s32 w28; u8 b2C; u8 p2d[3];
