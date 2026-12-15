@@ -12,3 +12,5 @@ Made with AI assistance (Claude, Gemini), each match checked with the decomp's o
 Licence: MIT, the same as rac4-decomp.
 
 **Progress:** [PROGRESS.md](PROGRESS.md) compares rac4-decomp's own progress report with the matches here (how much is done, what is left, the biggest functions still to do), and [functions.csv](functions.csv) lists every function with its status.
+
+**Tool patch:** func_00147708, func_00147B68, func_001476A0 and func_00147B00 (DMA-wait loops) only build byte-for-byte with a small change to rac4-decomp's `tools/ps2eeas_nops.py` (reorder-mode branch whose condition register is set by the previous instruction): [tools/ps2eeas_nops-reorder-branch.patch](tools/ps2eeas_nops-reorder-branch.patch).

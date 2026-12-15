@@ -1,0 +1,47 @@
+diff --git a/tools/ps2eeas_nops.py b/tools/ps2eeas_nops.py
+index dcd18503..4afae642 100644
+--- a/tools/ps2eeas_nops.py
++++ b/tools/ps2eeas_nops.py
+@@ -350,6 +350,32 @@ def macro_access(lines, operands: str) -> bool:
+     return sizes.get(sym, SMALL + 1) > SMALL
+ 
+ 
++def reorder_dep_branch(lines, j):
++    """og 2026-12-14: for a reorder-mode branch on line J whose first register is the
++    destination of the previous instruction line (nops and .set lines skipped), GNU as
++    cannot move that instruction into the delay slot, so the delay slot is a plain nop.
++    Returns `.set noreorder`, the branch as a .word, a nop, `.set reorder`; else None."""
++    word = branch_as_word(lines[j])
++    if word is None:
++        return None
++    ops = [o.strip() for o in re.match(r"^\s*[a-z]+\s+([^#]*)", lines[j]).group(1).split(",")]
++    k = j - 1
++    while k >= 0:
++        s = lines[k].strip()
++        if not s or s.startswith("#") or s in (".set\tnoreorder", ".set\treorder", "nop") or s.startswith(".p2align"):
++            k -= 1
++            continue
++        break
++    else:
++        return None
++    m = INSN_LINE.match(lines[k].strip())
++    if not m or lines[k].strip().startswith("."):
++        return None
++    if m.group(2).split(",")[0].strip() != ops[0]:
++        return None
++    return "\t.set\tnoreorder\n" + word + "\tnop\n\t.set\treorder\n"
++
++
+ def move_sites(lines, start, end):
+     """Source lines that read the FP register a reorder-mode `mtc1`/`li.s`
+     on the previous instruction line wrote; the nop goes before them. A
+@@ -498,6 +524,9 @@ def main() -> None:
+             reorder = True
+         if j in as_words:
+             word = branch_as_word(line) if not reorder else None
++            if word is None and reorder:
++                # og 2026-12-14: see reorder_dep_branch()
++                word = reorder_dep_branch(lines, j)
+             if word is None:
+                 sys.exit(f"ps2eeas_nops: {src_path}:{j + 1}: GNU as pads this branch more "
+                          f"than ps2eeas did, and it cannot be written as a .word here: {stripped}")
