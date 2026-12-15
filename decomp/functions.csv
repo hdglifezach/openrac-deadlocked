@@ -2349,7 +2349,6 @@ func_01EE4DF0,main/net.text/01EExxxx,core,528,not started
 func_L01_004B2E60,Shared level code,level_code,528,not started
 func_L01_004B6768,Shared level code,level_code,528,not started
 func_L01_004B95F8,Shared level code,level_code,528,not started
-func_L00_0060D838,Shared level code,level_code,528,not started
 func_L01_0063B728,Shared level code,level_code,528,not started
 func_L00_0055BDA8,Level 00: Multiplayer Menu,level_code,528,not started
 func_003F97C0,main/.text/003Fxxxx,core,524,not started
@@ -5063,7 +5062,6 @@ func_0044C5E8,main/.text/0044xxxx,core,64,not started
 func_0044CFA8,main/.text/0044xxxx,core,64,not started
 func_004535A0,main/.text/0045xxxx,core,64,not started
 func_00453EB0,main/.text/0045xxxx,core,64,not started
-func_00477680,main/.text/0047xxxx,core,64,not started
 func_004797D8,main/.text/0047xxxx,core,64,not started
 func_004FBA10,main/.text/004Fxxxx,core,64,not started
 func_004FBF90,main/.text/004Fxxxx,core,64,not started
@@ -6642,7 +6640,6 @@ func_L00_006140F8,Shared level code,level_code,4,not started
 func_L00_006145A0,Shared level code,level_code,4,not started
 func_L00_00614C18,Shared level code,level_code,4,not started
 func_L00_00615BD8,Shared level code,level_code,4,not started
-func_L00_00615D50,Shared level code,level_code,4,not started
 func_L00_006162D0,Shared level code,level_code,4,not started
 func_L00_006176B8,Shared level code,level_code,4,not started
 func_L00_00617908,Shared level code,level_code,4,not started
@@ -7275,6 +7272,7 @@ func_004E7E58,game/004E7E58,core,528,matched upstream
 func_01EB2CD0,net/01EB2CD0,core,528,matched upstream
 func_01ED4498,net/01ED4498,core,528,matched upstream
 func_L01_00586540,Shared level code,level_code,528,matched upstream
+func_L00_0060D838,Shared level code,level_code,528,matched here (not yet upstream)
 func_L01_004AA3F8,Level 01: Dreadzone Station (and 21),level_code,528,matched upstream
 func_01EB7560,net/01EB7560,core,524,matched upstream
 func_L01_00432D58,Shared level code,level_code,524,partly matched upstream (95%)
@@ -13848,6 +13846,7 @@ func_01F0410C,net/01F0410C,core,64,matched upstream
 func_01F06CD4,net/01F06CD4,core,64,matched upstream
 func_01F09C2C,net/01F09C2C,core,64,matched upstream
 func_01F09C6C,net/01F09C6C,core,64,matched upstream
+func_00477680,main/.text/0047xxxx,core,64,matched here (not yet upstream)
 func_00547AC8,main/.text/0054xxxx,core,64,partly matched upstream (95%)
 func_L01_003D0838,Shared level code,level_code,64,matched upstream
 func_L01_003EE8F0,Shared level code,level_code,64,matched upstream
@@ -18372,5 +18371,6 @@ func_L08_0065FA40,Level 08: Mining Facility (and 28),level_code,8,matched upstre
 func_L15_00518658,Level 15: Control Level (and 35),level_code,8,matched upstream
 func_L41_0059F768,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,8,matched upstream
 func_L00_0060E440,Shared level code,level_code,4,matched here (not yet upstream)
+func_L00_00615D50,Shared level code,level_code,4,matched here (not yet upstream)
 func_L00_006E8D70,Shared level code,level_code,4,matched here (not yet upstream)
 func_L00_0072BD18,Shared level code,level_code,4,matched here (not yet upstream)
