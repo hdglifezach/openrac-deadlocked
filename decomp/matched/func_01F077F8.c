@@ -17,7 +17,7 @@ extern s32 func_01EE3AAC(void *arg0);
 extern char D_0019E3C8[];
 extern u8 D_0019E3E0[];
 extern char D_0019E468[];
-extern char D_0019E470__pal[];
+extern char D_0019E470[];
 extern u8 *D_0016E490[];
 extern s32 D_0016E6DC;
 
@@ -36,7 +36,7 @@ void func_01F077F8(Type1 *arg0, s32 arg1) {
         func_01F0C090(D_0019E3C8, 0x40);
         return;
     }
-    p = func_01EF3470(p, (s32)D_0019E470__pal);
+    p = func_01EF3470(p, (s32)D_0019E470);
     if (p == 0) {
         func_01F0C090(D_0019E3C8, 0x49);
         return;
