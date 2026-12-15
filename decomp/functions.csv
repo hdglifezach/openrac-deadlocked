@@ -573,7 +573,6 @@ func_00426A30,main/.text/0042xxxx,core,1608,not started
 func_L01_004292E8,Shared level code,level_code,1608,not started
 func_L01_00459C38,Shared level code,level_code,1604,not started
 func_L01_00405520,Shared level code,level_code,1600,not started
-func_L00_005898E8,Shared level code,level_code,1600,not started
 func_L01_003D0CD8,Level 01: Dreadzone Station (and 21),level_code,1600,not started
 func_FB_0045C7E8,frontbin/.text/0045xxxx,core,1596,not started
 func_0045D168,main/.text/0045xxxx,core,1596,not started
@@ -4201,7 +4200,6 @@ func_00477E10,main/.text/0047xxxx,core,188,not started
 func_00513628,main/.text/0051xxxx,core,188,not started
 func_00525190,main/.text/0052xxxx,core,188,not started
 func_0054B2B8,main/.text/0054xxxx,core,188,not started
-func_001488B8,main/core.text/0014xxxx,core,188,not started
 func_0014DDC0,main/core.text/0014xxxx,core,188,not started
 func_01EC64C8,main/net.text/01ECxxxx,core,188,not started
 func_01EDB980,main/net.text/01EDxxxx,core,188,not started
@@ -6951,6 +6949,7 @@ func_L00_006088B8,Shared level code,level_code,1720,matched upstream
 func_00143B60,core/00143B60,core,1704,matched upstream
 func_0015E848,core/0015E848,core,1700,matched upstream
 func_L00_005466E8,Level 00: Multiplayer Menu,level_code,1672,matched upstream
+func_L00_005898E8,Shared level code,level_code,1600,matched here (not yet upstream)
 func_L00_004F45B0,Level 00: Multiplayer Menu,level_code,1540,matched here (not yet upstream)
 func_L00_00718C60,Level 00: Multiplayer Menu,level_code,1508,matched upstream
 func_01EDD5C8,net/01EDD5C8,core,1500,matched upstream
@@ -9567,6 +9566,7 @@ func_004BF658,main/.text/004Bxxxx,core,188,partly matched upstream (98%)
 func_004BF718,main/.text/004Bxxxx,core,188,partly matched upstream (98%)
 func_001260B0,main/core.text/0012xxxx,core,188,partly matched upstream (93%)
 func_00128250,main/core.text/0012xxxx,core,188,matched here (not yet upstream)
+func_001488B8,main/core.text/0014xxxx,core,188,matched here (not yet upstream)
 func_001593C8,main/core.text/0015xxxx,core,188,matched here (not yet upstream)
 func_01F05F30,main/net.text/01F0xxxx,core,188,partly matched upstream (95%)
 func_L02_003C5F10,Shared level code,level_code,188,matched upstream
