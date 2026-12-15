@@ -57,8 +57,7 @@ playable. It is all public (GPL) and meant to go back into OpenRAC.
 
 ### Known issues
 
-- The zoomed (scoped) rifle view lacks the PS2's red reticle and radial blur. A fall out of the map on Kronos was reported but could not be reproduced - if it happens to you, say which challenge/spot and whether Ratchet respawned.
-- The space shot between planets doesn't show the destination planet yet. The Big Sleep's gas haze is close to retail but not exact (characters get a faint green tint).
+- The zoomed rifle view lacks the PS2's radial blur (the red reticle is back). The Big Sleep's gas haze and the glow/bloom effects are close to retail but not exact. A fall out of the map on Kronos was reported but could not be reproduced - if it happens to you, say which challenge/spot and whether Ratchet respawned.
 - Small visual differences are still being hunted: a too-bright green beam on the hub ship pad.
 - Keyboard + mouse: the hovership/hoverbike tilt animation doesn't play when steering with the mouse.
 - Co-op and online multiplayer are **not** playable yet. Local multiplayer maps load.
