@@ -1,0 +1,44 @@
+/* cflags: -O2 -G8 -Wuninitialized -Wa,-G0 -ffunction-sections */
+/* NOTE: L00_0070FC58 by OG r10: upstream PAL twin (same code as PAL L00_00713A78, catalogue fingerprint); EXACT with remote cc.sh, standalone, relocations checked against US retail (audit_relocs) */
+/* source: upstream PAL twin src/pal/overlays/l00_multiplayer_menu/L00_00713A78.c, function renamed to func_L00_0070FC58, otherwise unchanged */
+#include "common.h"
+extern int func_0045E850(int);
+#include "pal/dialog_71d890.h"
+#include "pal/multiplayer_menu.h"
+#include "pal/multiplayer_confirmation.h"
+struct Context *D_00220DD4 = 0;
+extern int D_003B1738[];
+int func_L00_0070FC58(int a1) {
+ int result = 1;
+ PalConfirmationContext *ctx = (PalConfirmationContext *)D_00220DD4;
+ if (a1 == 2) {
+  PalConfirmationPanel *p = ctx->panel;
+  PalConfirmationPanel *q = NULL;
+  if (p) { if (p->visible != 1) p = 0; q = p; }
+  if (!q) {
+   int ok = 0;
+   if (D_003B1738[0] != -1) ok = result;
+
+   if (ok) {
+    int x = func_0045E850(13326);
+    int y = func_0045E850(13327);
+    func_L00_0071D890(ctx, x, y, 4, func_L00_0071DD50, 0, 0.6f, 0);
+    func_L00_00713698(0);
+
+   }
+   result = 2;
+  }
+ }
+ return result;
+}
+
+extern s32 func_0011D920(s8 *, s8 *, ...);
+#include "pal/request_761c88.h"
+extern int func_L00_0070D8B0(PalRequest761C88 *);
+extern int D_00223510;
+
+extern int D_00220B54;
+extern int D_00220B58;
+#include "pal/profile_001721E0.h"
+extern char D_004BFB70[];
+extern char D_00221720[];
