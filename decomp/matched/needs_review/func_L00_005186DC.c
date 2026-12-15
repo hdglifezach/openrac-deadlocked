@@ -1,0 +1,26 @@
+/* cflags: @ee29 @eeas -O2 -G8 -fno-strict-aliasing */
+/* NOTE: rac3 UYA twin port; match ignores orphan words outside the function: lead 4 B (0xCDCDCDCD link fill / preceding epilog word in the catalogue range) */
+
+extern s32 func_L00_005184C8(void *);
+
+typedef struct {
+    s32 pad0[2];
+    s32 unk8;
+    s32 unkC;
+} T_004DC8E0;
+
+typedef struct {
+    T_004DC8E0 *unk0;
+    s32 pad4[31];
+    s32 unk80;
+} S_004DC8E0;
+
+s32 func_L00_005186DC(void *a0) {
+    s32 ret = func_L00_005184C8(a0);
+    if (ret == 0) {
+        (*(S_004DC8E0 **)((char *)a0 + 0x1C))->unk0->unk8 = 8;
+        (*(S_004DC8E0 **)((char *)a0 + 0x1C))->unk80 = 8;
+        (*(S_004DC8E0 **)((char *)a0 + 0x1C))->unk0->unkC = 8;
+    }
+    return ret;
+}
