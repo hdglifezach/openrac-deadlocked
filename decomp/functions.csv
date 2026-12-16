@@ -3428,7 +3428,6 @@ func_0047ACC0,main/.text/0047xxxx,core,288,not started
 func_0048B0A0,main/.text/0048xxxx,core,288,not started
 func_0048F960,main/.text/0048xxxx,core,288,not started
 func_004EA370,main/.text/004Exxxx,core,288,not started
-func_004EE248,main/.text/004Exxxx,core,288,not started
 func_00524CA0,main/.text/0052xxxx,core,288,not started
 func_0013BC28,main/core.text/0013xxxx,core,288,not started
 func_0013FEC0,main/core.text/0013xxxx,core,288,not started
@@ -8008,6 +8007,7 @@ func_01EDB798,net/01EDB798,core,288,matched upstream
 func_01EEB804,net/01EEB804,core,288,matched upstream
 func_004934F8,main/.text/0049xxxx,core,288,matched here (not yet upstream)
 func_004ED688,main/.text/004Exxxx,core,288,partly matched upstream (97%)
+func_004EE248,main/.text/004Exxxx,core,288,matched here (not yet upstream)
 func_01EE5BD0,main/net.text/01EExxxx,core,288,partly matched upstream (79%)
 func_L01_00475BB8,Shared level code,level_code,288,matched here (not yet upstream)
 func_L01_0048DDB0,Shared level code,level_code,288,matched upstream
