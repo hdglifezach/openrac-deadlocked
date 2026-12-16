@@ -64,6 +64,10 @@ playable. It is all public (GPL) and meant to go back into OpenRAC.
 - Mods do not load into the Deadlocked port yet.
 - Gamepad and keyboard + mouse both work. See [docs/PLAYTESTING.md](docs/PLAYTESTING.md) for what to test.
 
+### Updating
+
+Already installed? Download **[Update.cmd](https://github.com/hdglifezach/openrac-deadlocked/raw/main/Update.cmd)** and double-click it (it can sit anywhere). It downloads the newest playtest kit (scripts only, no game data), backs up your saves and runs the same update as `Build-From-Disc.cmd -Update`, rebuilding from your own disc in the folder you installed to. `Update.cmd -DryRun` only checks what's new.
+
 ### Your saves
 
 Your saves (memory cards) live in the `cards` folder of your install and are **kept when you update** (`Build-From-Disc.cmd -Update` never deletes them, and saves from earlier playtest builds load in newer ones).
