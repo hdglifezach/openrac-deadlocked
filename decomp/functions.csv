@@ -350,7 +350,6 @@ func_L00_00746898,Level 00: Multiplayer Menu,level_code,2164,not started
 func_L00_00773230,Level 00: Multiplayer Menu,level_code,2160,not started
 func_L00_00592E60,Shared level code,level_code,2144,not started
 func_L00_00703860,Shared level code,level_code,2144,not started
-func_L00_00751C28,Level 00: Multiplayer Menu,level_code,2144,not started
 func_L15_004DD658,Level 15: Control Level (and 35),level_code,2140,not started
 func_00484710,main/.text/0048xxxx,core,2136,not started
 func_004C1640,main/.text/004Cxxxx,core,2136,not started
@@ -432,7 +431,6 @@ func_004053C8,main/.text/0040xxxx,core,1920,not started
 func_L00_006EDE18,Shared level code,level_code,1916,not started
 func_L00_00750A90,Level 00: Multiplayer Menu,level_code,1912,not started
 func_L41_00447718,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,1912,not started
-func_L00_00743580,Level 00: Multiplayer Menu,level_code,1908,not started
 func_L00_006B9010,Shared level code,level_code,1904,not started
 func_L41_003DDCA0,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,1904,not started
 func_L41_003DCD98,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,1900,not started
@@ -546,7 +544,6 @@ func_L00_005217B4,Level 00: Multiplayer Menu,level_code,1656,not started
 func_0047E4C8,main/.text/0047xxxx,core,1652,not started
 func_00517F50,main/.text/0051xxxx,core,1652,not started
 func_L05_0049F870,Shared level code,level_code,1652,not started
-func_L00_006B5158,Shared level code,level_code,1652,not started
 func_L10_004D4CF0,Level 10: Torval Ruins (and 30),level_code,1652,not started
 func_L01_005A1B38,Shared level code,level_code,1648,not started
 func_L41_00444890,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,1648,not started
@@ -722,7 +719,6 @@ func_L02_00402870,Shared level code,level_code,1404,not started
 func_L05_00469428,Shared level code,level_code,1404,not started
 func_L01_004AB360,Shared level code,level_code,1404,not started
 func_00452E98,main/.text/0045xxxx,core,1400,not started
-func_L00_0074D168,Level 00: Multiplayer Menu,level_code,1400,not started
 func_L00_0075C2C8,Level 00: Multiplayer Menu,level_code,1396,not started
 func_L13_004DD350,Level 13: Maraxus Prison (and 33),level_code,1396,not started
 func_L02_004C6788,Shared level code,level_code,1388,not started
@@ -733,7 +729,6 @@ func_L41_0043B418,Level 41: Battledome Tower (all 22 multiplayer maps),level_cod
 func_L41_00441530,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,1380,not started
 func_L01_004A5E38,Shared level code,level_code,1376,not started
 func_L00_00514460,Level 00: Multiplayer Menu,level_code,1376,not started
-func_L00_00758C38,Level 00: Multiplayer Menu,level_code,1376,not started
 func_L01_004DE318,Level 01: Dreadzone Station (and 21),level_code,1376,not started
 func_L00_006BF300,Shared level code,level_code,1372,not started
 func_L00_005236FC,Level 00: Multiplayer Menu,level_code,1372,not started
@@ -1261,7 +1256,6 @@ func_004B1260,main/.text/004Bxxxx,core,904,not started
 func_01EC7E20,main/net.text/01ECxxxx,core,904,not started
 func_L01_00429930,Shared level code,level_code,904,not started
 func_L01_00522228,Shared level code,level_code,904,not started
-func_004B5FF0,main/.text/004Bxxxx,core,900,not started
 func_L01_003F3E60,Shared level code,level_code,900,not started
 func_L01_0042F2F0,Shared level code,level_code,900,not started
 func_L00_0068B628,Shared level code,level_code,900,not started
@@ -1271,7 +1265,6 @@ func_L15_004EA508,Level 15: Control Level (and 35),level_code,900,not started
 func_L15_00501770,Level 15: Control Level (and 35),level_code,900,not started
 func_FB_00546300,frontbin/.text/0054xxxx,core,896,not started
 func_00478568,main/.text/0047xxxx,core,896,not started
-func_00547670,main/.text/0054xxxx,core,896,not started
 func_01EB5018,main/net.text/01EBxxxx,core,896,not started
 func_L01_003EB940,Shared level code,level_code,896,not started
 func_L01_00477548,Shared level code,level_code,896,not started
@@ -1459,7 +1452,6 @@ func_L15_00501440,Level 15: Control Level (and 35),level_code,816,not started
 func_L41_00412A88,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,816,not started
 func_00409060,main/.text/0040xxxx,core,812,not started
 func_00421E00,main/.text/0042xxxx,core,812,not started
-func_0043A9D0,main/.text/0043xxxx,core,812,not started
 func_0044AD28,main/.text/0044xxxx,core,812,not started
 func_004CC450,main/.text/004Cxxxx,core,812,not started
 func_L01_004CF868,Shared level code,level_code,812,not started
@@ -1484,7 +1476,6 @@ func_L01_0047DE90,Shared level code,level_code,804,not started
 func_L00_005B7820,Shared level code,level_code,804,not started
 func_L15_004EBF30,Level 15: Control Level (and 35),level_code,804,not started
 func_004209C0,main/.text/0042xxxx,core,800,not started
-func_0048F4C0,main/.text/0048xxxx,core,800,not started
 func_00495FB8,main/.text/0049xxxx,core,800,not started
 func_004CD048,main/.text/004Cxxxx,core,800,not started
 func_004FCE78,main/.text/004Fxxxx,core,800,not started
@@ -1560,7 +1551,6 @@ func_L00_0068D170,Shared level code,level_code,776,not started
 func_L00_006EA670,Shared level code,level_code,776,not started
 func_L00_007310A0,Level 00: Multiplayer Menu,level_code,776,not started
 func_0041A4A0,main/.text/0041xxxx,core,772,not started
-func_004E25E8,main/.text/004Exxxx,core,772,not started
 func_00132BA8,main/core.text/0013xxxx,core,772,not started
 func_L01_00555320,Shared level code,level_code,772,not started
 func_L00_0060E840,Shared level code,level_code,772,not started
@@ -1738,7 +1728,6 @@ func_004DCE90,main/.text/004Dxxxx,core,704,not started
 func_004EABC8,main/.text/004Exxxx,core,704,not started
 func_0012BBF0,main/core.text/0012xxxx,core,704,not started
 func_01EA5EC8,main/net.text/01EAxxxx,core,704,not started
-func_L05_00468760,Shared level code,level_code,704,not started
 func_L01_0046D8F0,Shared level code,level_code,704,not started
 func_L00_0060C9C8,Shared level code,level_code,704,not started
 func_L00_006735D8,Shared level code,level_code,704,not started
@@ -1761,7 +1750,6 @@ func_L01_004C4108,Shared level code,level_code,696,not started
 func_L00_0058AEB0,Shared level code,level_code,696,not started
 func_L00_006688C8,Shared level code,level_code,696,not started
 func_L00_00713E98,Level 00: Multiplayer Menu,level_code,696,not started
-func_L05_003E2050,Level 05: Dark Cathedral (and 25),level_code,696,not started
 func_L41_00417888,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,696,not started
 func_0043EAF8,main/.text/0043xxxx,core,692,not started
 func_0046E470,main/.text/0046xxxx,core,692,not started
@@ -2068,7 +2056,6 @@ func_0014FF60,main/core.text/0014xxxx,core,592,not started
 func_00150B78,main/core.text/0015xxxx,core,592,not started
 func_01EEA104,main/net.text/01EExxxx,core,592,not started
 func_L01_004B0F78,Shared level code,level_code,592,not started
-func_L01_004EC680,Shared level code,level_code,592,not started
 func_L00_00591B90,Shared level code,level_code,592,not started
 func_L00_0076F840,Level 00: Multiplayer Menu,level_code,592,not started
 func_L41_00443F20,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,592,not started
@@ -2192,7 +2179,6 @@ func_0014E5A0,main/core.text/0014xxxx,core,560,not started
 func_00158A30,main/core.text/0015xxxx,core,560,not started
 func_01EC85B8,main/net.text/01ECxxxx,core,560,not started
 func_01ED09B0,main/net.text/01EDxxxx,core,560,not started
-func_L01_003EE4B8,Shared level code,level_code,560,not started
 func_L01_00484570,Shared level code,level_code,560,not started
 func_L01_00499E68,Shared level code,level_code,560,not started
 func_L01_004D6DD8,Shared level code,level_code,560,not started
@@ -2200,7 +2186,6 @@ func_L01_004FC070,Shared level code,level_code,560,not started
 func_L00_00608F78,Shared level code,level_code,560,not started
 func_L00_005472D0,Level 00: Multiplayer Menu,level_code,560,not started
 func_L00_0055C050,Level 00: Multiplayer Menu,level_code,560,not started
-func_L00_00777520,Level 00: Multiplayer Menu,level_code,560,not started
 func_004300D0,main/.text/0043xxxx,core,556,not started
 func_00463E08,main/.text/0046xxxx,core,556,not started
 func_00483418,main/.text/0048xxxx,core,556,not started
@@ -2418,7 +2403,6 @@ func_L14_003E9B40,Level 14: Ghost Station (and 34),level_code,504,not started
 func_0043AD00,main/.text/0043xxxx,core,500,not started
 func_0043E130,main/.text/0043xxxx,core,500,not started
 func_0046C220,main/.text/0046xxxx,core,500,not started
-func_004F3608,main/.text/004Fxxxx,core,500,not started
 func_00549840,main/.text/0054xxxx,core,500,not started
 func_0012D098,main/core.text/0012xxxx,core,500,not started
 func_0015D818,main/core.text/0015xxxx,core,500,not started
@@ -2573,7 +2557,6 @@ func_01EF9E90,main/net.text/01EFxxxx,core,468,not started
 func_L01_0049BF18,Shared level code,level_code,468,not started
 func_L05_004A0440,Shared level code,level_code,468,not started
 func_L01_004A7570,Shared level code,level_code,468,not started
-func_L02_004C7470,Shared level code,level_code,468,not started
 func_L05_004DEB20,Shared level code,level_code,468,not started
 func_L00_00762FC8,Level 00: Multiplayer Menu,level_code,468,not started
 func_L01_004569E8,Level 01: Dreadzone Station (and 21),level_code,468,not started
@@ -2885,7 +2868,6 @@ func_0013834C,main/core.text/0013xxxx,core,404,not started
 func_0014D5A0,main/core.text/0014xxxx,core,404,not started
 func_01EB8608,main/net.text/01EBxxxx,core,404,not started
 func_01ED1188,main/net.text/01EDxxxx,core,404,not started
-func_L01_0048AF28,Shared level code,level_code,404,not started
 func_L01_004B2B28,Shared level code,level_code,404,not started
 func_L01_004D96A0,Shared level code,level_code,404,not started
 func_L01_004EF488,Shared level code,level_code,404,not started
@@ -2973,7 +2955,6 @@ func_004BF8E0,main/.text/004Bxxxx,core,384,not started
 func_004F48F8,main/.text/004Fxxxx,core,384,not started
 func_0014A6C8,main/core.text/0014xxxx,core,384,not started
 func_01EBECA0,main/net.text/01EBxxxx,core,384,not started
-func_01EFC814,main/net.text/01EFxxxx,core,384,not started
 func_01EFF0CC,main/net.text/01EFxxxx,core,384,not started
 func_L01_003D73F0,Shared level code,level_code,384,not started
 func_L01_00440830,Shared level code,level_code,384,not started
@@ -2992,7 +2973,6 @@ func_01ED9638,main/net.text/01EDxxxx,core,380,not started
 func_01EE7260,main/net.text/01EExxxx,core,380,not started
 func_L01_00459A60,Shared level code,level_code,380,not started
 func_L01_00471F58,Shared level code,level_code,380,not started
-func_L02_004CC170,Shared level code,level_code,380,not started
 func_L01_004EE3A0,Shared level code,level_code,380,not started
 func_L00_005AF738,Shared level code,level_code,380,not started
 func_L00_0060E2C0,Shared level code,level_code,380,not started
@@ -3138,7 +3118,6 @@ func_L11_004084C8,Shared level code,level_code,352,not started
 func_L01_00426450,Shared level code,level_code,352,not started
 func_L01_0047B2F0,Shared level code,level_code,352,not started
 func_L01_0048B648,Shared level code,level_code,352,not started
-func_L01_004D2D00,Shared level code,level_code,352,not started
 func_L01_004EFFE0,Shared level code,level_code,352,not started
 func_L01_00569B50,Shared level code,level_code,352,not started
 func_L00_00590790,Shared level code,level_code,352,not started
@@ -3171,8 +3150,6 @@ func_L00_00514AB0,Level 00: Multiplayer Menu,level_code,348,not started
 func_L00_00747DA0,Level 00: Multiplayer Menu,level_code,348,not started
 func_L00_0075B798,Level 00: Multiplayer Menu,level_code,348,not started
 func_L01_004E4C38,Level 01: Dreadzone Station (and 21),level_code,348,not started
-func_L02_004BFD80,Level 02: Catacrom Graveyard (and 22),level_code,348,not started
-func_L02_004BFF38,Level 02: Catacrom Graveyard (and 22),level_code,348,not started
 func_L05_004DB730,Level 05: Dark Cathedral (and 25),level_code,348,not started
 func_L14_004BBDC0,Level 14: Ghost Station (and 34),level_code,348,not started
 func_L41_003D9B68,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,348,not started
@@ -3964,7 +3941,6 @@ func_L00_00614718,Shared level code,level_code,200,not started
 func_L01_00627548,Shared level code,level_code,200,not started
 func_L00_006C8118,Shared level code,level_code,200,not started
 func_L00_0070D440,Level 00: Multiplayer Menu,level_code,200,not started
-func_L00_0070FB90,Level 00: Multiplayer Menu,level_code,200,not started
 func_L15_004EA440,Level 15: Control Level (and 35),level_code,200,not started
 func_00408EF0,main/.text/0040xxxx,core,196,not started
 func_00428380,main/.text/0042xxxx,core,196,not started
@@ -4013,7 +3989,6 @@ func_L00_006093E8,Shared level code,level_code,192,not started
 func_L00_006176C0,Shared level code,level_code,192,not started
 func_L00_00533C7C,Level 00: Multiplayer Menu,level_code,192,not started
 func_L00_0053422C,Level 00: Multiplayer Menu,level_code,192,not started
-func_L00_0075F078,Level 00: Multiplayer Menu,level_code,192,not started
 func_L00_00763FD0,Level 00: Multiplayer Menu,level_code,192,not started
 func_L01_00531210,Level 01: Dreadzone Station (and 21),level_code,192,not started
 func_0044E100,main/.text/0044xxxx,core,188,not started
@@ -4031,7 +4006,6 @@ func_L01_0042EC58,Shared level code,level_code,188,not started
 func_L01_005A8868,Shared level code,level_code,188,not started
 func_L00_005E9AA8,Shared level code,level_code,188,not started
 func_L01_0064ED98,Shared level code,level_code,188,not started
-func_L00_006D1E38,Shared level code,level_code,188,not started
 func_L00_004FAAF0,Level 00: Multiplayer Menu,level_code,188,not started
 func_L00_005B17E8,Level 00: Multiplayer Menu,level_code,188,not started
 func_003F92E0,main/.text/003Fxxxx,core,184,not started
@@ -4172,7 +4146,6 @@ func_L01_004FF498,Shared level code,level_code,168,not started
 func_L01_00591EE0,Shared level code,level_code,168,not started
 func_L00_00592900,Shared level code,level_code,168,not started
 func_L00_00519944,Level 00: Multiplayer Menu,level_code,168,not started
-func_L00_00754CF8,Level 00: Multiplayer Menu,level_code,168,not started
 func_00408FB8,main/.text/0040xxxx,core,164,not started
 func_00410998,main/.text/0041xxxx,core,164,not started
 func_004319A8,main/.text/0043xxxx,core,164,not started
@@ -4206,7 +4179,6 @@ func_00131968,main/core.text/0013xxxx,core,160,not started
 func_L01_00437D00,Shared level code,level_code,160,not started
 func_L01_00440FC0,Shared level code,level_code,160,not started
 func_L01_0045C458,Shared level code,level_code,160,not started
-func_L06_004C8248,Shared level code,level_code,160,not started
 func_L01_00538DC0,Shared level code,level_code,160,not started
 func_L00_00581E68,Shared level code,level_code,160,not started
 func_L00_006FEFA0,Shared level code,level_code,160,not started
@@ -4222,7 +4194,6 @@ func_0043F1A8,main/.text/0043xxxx,core,156,not started
 func_00454298,main/.text/0045xxxx,core,156,not started
 func_0045F370,main/.text/0045xxxx,core,156,not started
 func_00473FE8,main/.text/0047xxxx,core,156,not started
-func_004758E8,main/.text/0047xxxx,core,156,not started
 func_0047AB30,main/.text/0047xxxx,core,156,not started
 func_004EDC48,main/.text/004Exxxx,core,156,not started
 func_0013FA00,main/core.text/0013xxxx,core,156,not started
@@ -4411,7 +4382,6 @@ func_0040D0B8,main/.text/0040xxxx,core,124,not started
 func_00477C18,main/.text/0047xxxx,core,124,not started
 func_00477C98,main/.text/0047xxxx,core,124,not started
 func_0053CBD0,main/.text/0053xxxx,core,124,not started
-func_00546BC0,main/.text/0054xxxx,core,124,not started
 func_0012E370,main/core.text/0012xxxx,core,124,not started
 func_01E9C0B0,main/net.text/01E9xxxx,core,124,not started
 func_01EC3E48,main/net.text/01ECxxxx,core,124,not started
@@ -4493,7 +4463,6 @@ func_00403210,main/.text/0040xxxx,core,108,not started
 func_00412D68,main/.text/0041xxxx,core,108,not started
 func_00436BA0,main/.text/0043xxxx,core,108,not started
 func_00452D98,main/.text/0045xxxx,core,108,not started
-func_0045E360,main/.text/0045xxxx,core,108,not started
 func_0045FEE0,main/.text/0045xxxx,core,108,not started
 func_0054AF48,main/.text/0054xxxx,core,108,not started
 func_00163300,main/core.text/0016xxxx,core,108,not started
@@ -4509,7 +4478,6 @@ func_L01_00653428,Shared level code,level_code,108,not started
 func_L00_00553D58,Level 00: Multiplayer Menu,level_code,108,not started
 func_L00_00564940,Level 00: Multiplayer Menu,level_code,108,not started
 func_003FE980,main/.text/003Fxxxx,core,104,not started
-func_004469E8,main/.text/0044xxxx,core,104,not started
 func_0046BEC8,main/.text/0046xxxx,core,104,not started
 func_004FE2B0,main/.text/004Fxxxx,core,104,not started
 func_00136DA8,main/core.text/0013xxxx,core,104,not started
@@ -4542,7 +4510,6 @@ func_L05_005FE048,Shared level code,level_code,100,not started
 func_L00_004FFA5C,Level 00: Multiplayer Menu,level_code,100,not started
 func_L00_0050D1F8,Level 00: Multiplayer Menu,level_code,100,not started
 func_L00_0050D930,Level 00: Multiplayer Menu,level_code,100,not started
-func_L00_00517270,Level 00: Multiplayer Menu,level_code,100,not started
 func_L00_0055A770,Level 00: Multiplayer Menu,level_code,100,not started
 func_L00_0055BFE8,Level 00: Multiplayer Menu,level_code,100,not started
 func_L00_0055C2B0,Level 00: Multiplayer Menu,level_code,100,not started
@@ -4560,8 +4527,6 @@ func_004FE0E0,main/.text/004Fxxxx,core,96,not started
 func_0050D2E8,main/.text/0050xxxx,core,96,not started
 func_00548418,main/.text/0054xxxx,core,96,not started
 func_01EAD64C,main/net.text/01EAxxxx,core,96,not started
-func_01ED8528,main/net.text/01EDxxxx,core,96,not started
-func_L02_004CC318,Shared level code,level_code,96,not started
 func_L01_00665EE0,Shared level code,level_code,96,not started
 func_L00_004FDCE0,Level 00: Multiplayer Menu,level_code,96,not started
 func_L00_004FE1F8,Level 00: Multiplayer Menu,level_code,96,not started
@@ -4705,7 +4670,6 @@ func_L00_00670478,Shared level code,level_code,72,not started
 func_L00_00516720,Level 00: Multiplayer Menu,level_code,72,not started
 func_L00_0051A7B8,Level 00: Multiplayer Menu,level_code,72,not started
 func_L00_00538D50,Level 00: Multiplayer Menu,level_code,72,not started
-func_L00_00730510,Level 00: Multiplayer Menu,level_code,72,not started
 func_L14_00540FF8,Level 14: Ghost Station (and 34),level_code,72,not started
 func_L41_00449080,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,72,not started
 func_003FE788,main/.text/003Fxxxx,core,68,not started
@@ -5204,7 +5168,6 @@ func_01EB30B0,main/net.text/01EBxxxx,core,20,not started
 func_01ED6E30,main/net.text/01EDxxxx,core,20,not started
 func_01ED7AD8,main/net.text/01EDxxxx,core,20,not started
 func_L05_004651A0,Shared level code,level_code,20,not started
-func_L04_0049F3D0,Shared level code,level_code,20,not started
 func_L13_004C4628,Shared level code,level_code,20,not started
 func_L01_004D0788,Shared level code,level_code,20,not started
 func_L07_0053ECA8,Shared level code,level_code,20,not started
@@ -6562,12 +6525,14 @@ func_L00_004F5A88,Level 00: Multiplayer Menu,level_code,2772,matched here (not y
 func_001203C0,core/001203C0,core,2524,matched upstream
 func_L00_0053E428,Level 00: Multiplayer Menu,level_code,2524,matched upstream
 func_00134860,libm/kf_rem_pio2,core,2380,matched upstream
+func_L00_00751C28,Level 00: Multiplayer Menu,level_code,2144,matched here (not yet upstream)
 func_L00_005032F8,Level 00: Multiplayer Menu,level_code,2008,matched upstream
 func_L00_0052C0A0,Level 00: Multiplayer Menu,level_code,2008,matched upstream
 func_L00_0052C878,Level 00: Multiplayer Menu,level_code,1972,matched upstream
 func_L00_004EEF60,Level 00: Multiplayer Menu,level_code,1964,matched here (not yet upstream)
 func_L00_0072A178,Level 00: Multiplayer Menu,level_code,1964,partly matched upstream (87%)
 func_L00_00505478,Level 00: Multiplayer Menu,level_code,1936,matched upstream
+func_L00_00743580,Level 00: Multiplayer Menu,level_code,1908,matched here (not yet upstream)
 func_L00_00743DA0,Level 00: Multiplayer Menu,level_code,1900,matched upstream
 func_L00_0053AAB0,Level 00: Multiplayer Menu,level_code,1820,matched here (not yet upstream)
 func_0013C8D8,core/0013C8D8,core,1796,matched upstream
@@ -6576,6 +6541,7 @@ func_L00_006088B8,Shared level code,level_code,1720,matched upstream
 func_00143B60,core/00143B60,core,1704,matched upstream
 func_0015E848,core/0015E848,core,1700,matched upstream
 func_L00_005466E8,Level 00: Multiplayer Menu,level_code,1672,matched upstream
+func_L00_006B5158,Shared level code,level_code,1652,matched here (not yet upstream)
 func_L00_005898E8,Shared level code,level_code,1600,matched here (not yet upstream)
 func_L00_004F45B0,Level 00: Multiplayer Menu,level_code,1540,matched here (not yet upstream)
 func_L00_00718C60,Level 00: Multiplayer Menu,level_code,1508,matched upstream
@@ -6585,6 +6551,8 @@ func_L00_0051DBC8,Level 00: Multiplayer Menu,level_code,1488,matched upstream
 func_L00_006F7E18,Shared level code,level_code,1440,partly matched upstream (80%)
 func_L00_0052EBF8,Level 00: Multiplayer Menu,level_code,1432,matched upstream
 func_L00_0053A538,Level 00: Multiplayer Menu,level_code,1400,matched upstream
+func_L00_0074D168,Level 00: Multiplayer Menu,level_code,1400,matched here (not yet upstream)
+func_L00_00758C38,Level 00: Multiplayer Menu,level_code,1376,matched here (not yet upstream)
 func_L00_0072F888,Level 00: Multiplayer Menu,level_code,1372,matched upstream
 func_L00_00744530,Level 00: Multiplayer Menu,level_code,1372,matched upstream
 func_0013E410,core/0013E410,core,1368,matched upstream
@@ -6680,6 +6648,8 @@ func_L00_00721C10,Level 00: Multiplayer Menu,level_code,916,matched here (not ye
 func_L00_00504C30,Level 00: Multiplayer Menu,level_code,912,matched here (not yet upstream)
 func_L00_0075BD20,Level 00: Multiplayer Menu,level_code,908,matched upstream
 func_L00_0076A2C8,Level 00: Multiplayer Menu,level_code,908,matched here (not yet upstream)
+func_004B5FF0,main/.text/004Bxxxx,core,900,matched here (not yet upstream)
+func_00547670,main/.text/0054xxxx,core,896,matched here (not yet upstream)
 func_L00_00763C50,Level 00: Multiplayer Menu,level_code,892,matched here (not yet upstream)
 func_01EA13B8,net/01EA13B8,core,888,matched upstream
 func_001385A0,core/001385A0,core,884,matched upstream
@@ -6710,11 +6680,13 @@ func_004C8830,game/004C8830,core,816,matched upstream
 func_00502A88,game/00502A88,core,816,matched upstream
 func_L00_00729DD8,Level 00: Multiplayer Menu,level_code,816,matched upstream
 func_00549100,game/00549100,core,812,matched upstream
+func_0043A9D0,main/.text/0043xxxx,core,812,matched here (not yet upstream)
 func_0013DB18,main/core.text/0013xxxx,core,812,matched here (not yet upstream)
 func_L00_0074BE68,Level 00: Multiplayer Menu,level_code,812,matched here (not yet upstream)
 func_L00_005D3EB0,Shared level code,level_code,808,matched here (not yet upstream)
 func_L00_005370B0,Level 00: Multiplayer Menu,level_code,808,matched upstream
 func_L00_0059EEB0,Shared level code,level_code,804,matched upstream
+func_0048F4C0,main/.text/0048xxxx,core,800,matched here (not yet upstream)
 func_L00_006BB188,Shared level code,level_code,800,matched upstream
 func_0048D758,game/0048D758,core,796,matched upstream
 func_00541B68,main/.text/0054xxxx,core,796,matched here (not yet upstream)
@@ -6728,6 +6700,7 @@ func_01EF4188,net/01EF4188,core,780,matched upstream
 func_L00_00567B10,Level 00: Multiplayer Menu,level_code,780,matched upstream
 func_004BDA08,game/004BDA08,core,772,matched upstream
 func_01EFB8A8,net/01EFB8A8,core,772,matched upstream
+func_004E25E8,main/.text/004Exxxx,core,772,matched here (not yet upstream)
 func_0048A498,game/0048A498,core,764,matched upstream
 func_004D6F40,game/004D6F40,core,764,matched upstream
 func_01EE2CE0,net/01EE2CE0,core,764,matched upstream
@@ -6763,6 +6736,7 @@ func_004D2D30,main/.text/004Dxxxx,core,712,partly matched upstream (94%)
 func_L00_00749FB8,Level 00: Multiplayer Menu,level_code,712,matched upstream
 func_L00_00769628,Level 00: Multiplayer Menu,level_code,712,matched upstream
 func_001428A0,core/001428A0,core,704,matched upstream
+func_L05_00468760,Shared level code,level_code,704,matched here (not yet upstream)
 func_L00_00504750,Level 00: Multiplayer Menu,level_code,704,matched upstream
 func_0050CE70,game/0050CE70,core,700,matched upstream
 func_L00_00756DB8,Level 00: Multiplayer Menu,level_code,700,matched upstream
@@ -6770,6 +6744,7 @@ func_004BB460,game/004BB460,core,696,matched upstream
 func_L01_004A3208,Shared level code,level_code,696,matched upstream
 func_L00_006F4160,Shared level code,level_code,696,matched upstream
 func_L00_00536608,Level 00: Multiplayer Menu,level_code,696,matched upstream
+func_L05_003E2050,Level 05: Dark Cathedral (and 25),level_code,696,matched here (not yet upstream)
 func_00141AA0,core/00141AA0,core,692,matched upstream
 func_004DBEC0,game/004DBEC0,core,692,matched upstream
 func_004FE9A0,game/004FE9A0,core,692,matched upstream
@@ -6853,6 +6828,7 @@ func_L00_00527340,Level 00: Multiplayer Menu,level_code,596,matched upstream
 func_0013CFE0,core/0013CFE0,core,592,matched upstream
 func_0051BC70,game/0051BC70,core,592,matched upstream
 func_L01_004A7DA0,Shared level code,level_code,592,matched here (not yet upstream)
+func_L01_004EC680,Shared level code,level_code,592,matched here (not yet upstream)
 func_L00_00545F88,Level 00: Multiplayer Menu,level_code,592,matched upstream
 func_L00_0077C958,Level 00: Multiplayer Menu,level_code,592,matched upstream
 func_004C2750,game/004C2750,core,588,matched upstream
@@ -6887,8 +6863,10 @@ func_L00_00515AA0,Level 00: Multiplayer Menu,level_code,568,matched upstream
 func_L00_00535300,Level 00: Multiplayer Menu,level_code,568,matched here (not yet upstream)
 func_L00_0068DF88,Shared level code,level_code,564,matched upstream
 func_00484F68,game/00484F68,core,560,matched upstream
+func_L01_003EE4B8,Shared level code,level_code,560,matched here (not yet upstream)
 func_L01_004872A0,Shared level code,level_code,560,matched upstream
 func_L00_007515C0,Level 00: Multiplayer Menu,level_code,560,matched here (not yet upstream)
+func_L00_00777520,Level 00: Multiplayer Menu,level_code,560,matched here (not yet upstream)
 func_001264E8,core/001264E8,core,556,matched upstream
 func_01EE7C34,net/01EE7C34,core,556,matched upstream
 func_004F3B78,main/.text/004Fxxxx,core,556,matched here (not yet upstream)
@@ -6995,6 +6973,7 @@ func_01EAA898,net/01EAA898,core,500,matched upstream
 func_01EF5C54,net/01EF5C54,core,500,matched upstream
 func_00454060,main/.text/0045xxxx,core,500,matched here (not yet upstream)
 func_0048ACC0,main/.text/0048xxxx,core,500,matched here (not yet upstream)
+func_004F3608,main/.text/004Fxxxx,core,500,matched here (not yet upstream)
 func_L00_00545CB0,Level 00: Multiplayer Menu,level_code,500,matched upstream
 func_0015FE78,core/0015FE78,core,496,matched upstream
 func_00502FE0,game/00502FE0,core,496,matched upstream
@@ -7071,6 +7050,7 @@ func_01EE9B6C,net/01EE9B6C,core,468,matched upstream
 func_004586F8,main/.text/0045xxxx,core,468,matched here (not yet upstream)
 func_0050CAC0,main/.text/0050xxxx,core,468,partly matched upstream (97%)
 func_L01_004AF358,Shared level code,level_code,468,matched upstream
+func_L02_004C7470,Shared level code,level_code,468,matched here (not yet upstream)
 func_L01_00500548,Shared level code,level_code,468,matched upstream
 func_L01_00585828,Shared level code,level_code,468,matched upstream
 func_L00_0053D010,Level 00: Multiplayer Menu,level_code,468,matched upstream
@@ -7283,6 +7263,7 @@ func_0047BA40,game/0047BA40,core,404,matched upstream
 func_004F1950,game/004F1950,core,404,matched upstream
 func_0040CD40,main/.text/0040xxxx,core,404,matched here (not yet upstream)
 func_L01_003D6920,Shared level code,level_code,404,matched upstream
+func_L01_0048AF28,Shared level code,level_code,404,matched here (not yet upstream)
 func_L00_005B0C50,Shared level code,level_code,404,matched upstream
 func_L00_00614D70,Shared level code,level_code,404,matched upstream
 func_L00_00526030,Level 00: Multiplayer Menu,level_code,404,matched upstream
@@ -7361,6 +7342,7 @@ func_004C59A0,main/.text/004Cxxxx,core,384,matched here (not yet upstream)
 func_004D7BC0,main/.text/004Dxxxx,core,384,partly matched upstream (92%)
 func_005061D8,main/.text/0050xxxx,core,384,partly matched upstream (89%)
 func_01EA5370,main/net.text/01EAxxxx,core,384,matched here (not yet upstream)
+func_01EFC814,main/net.text/01EFxxxx,core,384,matched here (not yet upstream)
 func_L00_005682A0,Level 00: Multiplayer Menu,level_code,384,matched upstream
 func_L00_00776AB8,Level 00: Multiplayer Menu,level_code,384,matched upstream
 func_L00_00776D08,Level 00: Multiplayer Menu,level_code,384,matched upstream
@@ -7376,6 +7358,7 @@ func_01EC3288,net/01EC3288,core,380,matched upstream
 func_01ED1328,net/01ED1328,core,380,matched upstream
 func_01F00608,main/net.text/01F0xxxx,core,380,matched here (not yet upstream)
 func_L01_00489448,Shared level code,level_code,380,matched upstream
+func_L02_004CC170,Shared level code,level_code,380,matched here (not yet upstream)
 func_L00_00505E00,Level 00: Multiplayer Menu,level_code,380,matched upstream
 func_L00_00547558,Level 00: Multiplayer Menu,level_code,380,matched upstream
 func_L00_00714F10,Level 00: Multiplayer Menu,level_code,380,matched upstream
@@ -7519,6 +7502,7 @@ func_01ED8950,net/01ED8950,core,352,matched upstream
 func_01EFC654,net/01EFC654,core,352,matched upstream
 func_L01_003CC6D0,Shared level code,level_code,352,matched here (not yet upstream)
 func_L01_003D06D8,Shared level code,level_code,352,matched upstream
+func_L01_004D2D00,Shared level code,level_code,352,matched here (not yet upstream)
 func_L01_0056D850,Shared level code,level_code,352,matched upstream
 func_L01_0056DFC0,Shared level code,level_code,352,matched upstream
 func_L00_005C63F8,Shared level code,level_code,352,matched upstream
@@ -7547,6 +7531,8 @@ func_L00_0051D278,Level 00: Multiplayer Menu,level_code,348,matched upstream
 func_L00_00528348,Level 00: Multiplayer Menu,level_code,348,matched upstream
 func_L00_00554480,Level 00: Multiplayer Menu,level_code,348,matched upstream
 func_L00_007221C8,Level 00: Multiplayer Menu,level_code,348,matched upstream
+func_L02_004BFD80,Level 02: Catacrom Graveyard (and 22),level_code,348,matched here (not yet upstream)
+func_L02_004BFF38,Level 02: Catacrom Graveyard (and 22),level_code,348,matched here (not yet upstream)
 func_00137258,core/00137258,core,344,matched upstream
 func_00137558,core/00137558,core,344,matched upstream
 func_0013B8C8,core/0013B8C8,core,344,matched upstream
@@ -9150,6 +9136,7 @@ func_L00_005382C8,Level 00: Multiplayer Menu,level_code,200,matched upstream
 func_L00_005387E0,Level 00: Multiplayer Menu,level_code,200,matched upstream
 func_L00_0069E6E0,Level 00: Multiplayer Menu,level_code,200,matched upstream
 func_L00_0070AC80,Level 00: Multiplayer Menu,level_code,200,matched upstream
+func_L00_0070FB90,Level 00: Multiplayer Menu,level_code,200,matched here (not yet upstream)
 func_L00_0070FC58,Level 00: Multiplayer Menu,level_code,200,matched here (not yet upstream)
 func_L00_0076B9D0,Level 00: Multiplayer Menu,level_code,200,matched upstream
 func_L00_0076DDD8,Level 00: Multiplayer Menu,level_code,200,matched upstream
@@ -9329,6 +9316,7 @@ func_L00_007174C0,Level 00: Multiplayer Menu,level_code,192,matched upstream
 func_L00_00719C68,Level 00: Multiplayer Menu,level_code,192,matched upstream
 func_L00_00730B60,Level 00: Multiplayer Menu,level_code,192,matched upstream
 func_L00_00741800,Level 00: Multiplayer Menu,level_code,192,matched here (not yet upstream)
+func_L00_0075F078,Level 00: Multiplayer Menu,level_code,192,matched here (not yet upstream)
 func_L00_007646F0,Level 00: Multiplayer Menu,level_code,192,matched upstream
 func_L00_00774650,Level 00: Multiplayer Menu,level_code,192,matched upstream
 func_L10_004DCB98,Level 10: Torval Ruins (and 30),level_code,192,partly matched upstream (91%)
@@ -9379,6 +9367,7 @@ func_L01_005017D8,Shared level code,level_code,188,matched upstream
 func_L01_0056B840,Shared level code,level_code,188,matched upstream
 func_L00_00679CB8,Shared level code,level_code,188,matched upstream
 func_L01_006B31B0,Shared level code,level_code,188,matched upstream
+func_L00_006D1E38,Shared level code,level_code,188,matched here (not yet upstream)
 func_L00_006EA9C8,Shared level code,level_code,188,matched upstream
 func_L00_004FABB0,Level 00: Multiplayer Menu,level_code,188,matched here (not yet upstream)
 func_L00_004FE388,Level 00: Multiplayer Menu,level_code,188,matched upstream
@@ -9793,6 +9782,7 @@ func_L00_0070AFF0,Level 00: Multiplayer Menu,level_code,168,matched here (not ye
 func_L00_007160C8,Level 00: Multiplayer Menu,level_code,168,matched upstream
 func_L00_00717958,Level 00: Multiplayer Menu,level_code,168,matched upstream
 func_L00_00722348,Level 00: Multiplayer Menu,level_code,168,matched upstream
+func_L00_00754CF8,Level 00: Multiplayer Menu,level_code,168,matched here (not yet upstream)
 func_L00_00764250,Level 00: Multiplayer Menu,level_code,168,matched upstream
 func_L00_0076CE28,Level 00: Multiplayer Menu,level_code,168,matched upstream
 func_L00_007771D8,Level 00: Multiplayer Menu,level_code,168,matched upstream
@@ -9947,6 +9937,7 @@ func_01F04EC4,main/net.text/01F0xxxx,core,160,matched here (not yet upstream)
 func_L01_003D3F38,Shared level code,level_code,160,matched upstream
 func_L01_004A70D8,Shared level code,level_code,160,matched upstream
 func_L01_004C6600,Shared level code,level_code,160,matched upstream
+func_L06_004C8248,Shared level code,level_code,160,matched here (not yet upstream)
 func_L01_004CFF58,Shared level code,level_code,160,matched upstream
 func_L01_004D30A0,Shared level code,level_code,160,matched upstream
 func_L01_004E7980,Shared level code,level_code,160,matched upstream
@@ -10038,6 +10029,7 @@ func_01EFE5BC,net/01EFE5BC,core,156,matched upstream
 func_01F000C0,net/01F000C0,core,156,matched upstream
 func_01F03B5C,net/01F03B5C,core,156,matched upstream
 func_01F06FB4,net/01F06FB4,core,156,matched upstream
+func_004758E8,main/.text/0047xxxx,core,156,matched here (not yet upstream)
 func_L01_0043A9A0,Shared level code,level_code,156,matched upstream
 func_L01_004437A8,Shared level code,level_code,156,matched upstream
 func_L01_00449E28,Shared level code,level_code,156,matched upstream
@@ -11009,6 +11001,7 @@ func_01F0A0AC,net/01F0A0AC,core,124,matched upstream
 func_0045C6E8,main/.text/0045xxxx,core,124,partly matched upstream (88%)
 func_0045E160,main/.text/0045xxxx,core,124,matched here (not yet upstream)
 func_004B9330,main/.text/004Bxxxx,core,124,partly matched upstream (95%)
+func_00546BC0,main/.text/0054xxxx,core,124,matched here (not yet upstream)
 func_00127438,main/core.text/0012xxxx,core,124,matched here (not yet upstream)
 func_00127568,main/core.text/0012xxxx,core,124,matched here (not yet upstream)
 func_01EB5540,main/net.text/01EBxxxx,core,124,partly matched upstream (69%)
@@ -11625,6 +11618,7 @@ func_01F03E40,net/01F03E40,core,108,matched upstream
 func_01F09B50,net/01F09B50,core,108,matched upstream
 func_01F0B778,net/01F0B778,core,108,matched upstream
 func_01F0BF70,net/01F0BF70,core,108,matched upstream
+func_0045E360,main/.text/0045xxxx,core,108,matched here (not yet upstream)
 func_00122020,main/core.text/0012xxxx,core,108,partly matched upstream (85%)
 func_01ED0BE0,main/net.text/01EDxxxx,core,108,partly matched upstream (79%)
 func_L01_00405B60,Shared level code,level_code,108,matched upstream
@@ -11822,6 +11816,7 @@ func_01F0BBF8,net/01F0BBF8,core,104,matched upstream
 func_01F0BC60,net/01F0BC60,core,104,matched upstream
 func_01F0C720,net/01F0C720,core,104,matched upstream
 func_003FF720,main/.text/003Fxxxx,core,104,matched here (not yet upstream)
+func_004469E8,main/.text/0044xxxx,core,104,matched here (not yet upstream)
 func_0046D600,main/.text/0046xxxx,core,104,partly matched upstream (47%)
 func_004C3140,main/.text/004Cxxxx,core,104,partly matched upstream (93%)
 func_00127600,main/core.text/0012xxxx,core,104,matched here (not yet upstream)
@@ -12105,6 +12100,7 @@ func_L00_004F7340,Level 00: Multiplayer Menu,level_code,100,matched upstream
 func_L00_004FFBC0,Level 00: Multiplayer Menu,level_code,100,matched upstream
 func_L00_0050CA78,Level 00: Multiplayer Menu,level_code,100,matched upstream
 func_L00_00517208,Level 00: Multiplayer Menu,level_code,100,matched upstream
+func_L00_00517270,Level 00: Multiplayer Menu,level_code,100,matched here (not yet upstream)
 func_L00_00517358,Level 00: Multiplayer Menu,level_code,100,matched upstream
 func_L00_005190D8,Level 00: Multiplayer Menu,level_code,100,matched upstream
 func_L00_0051D000,Level 00: Multiplayer Menu,level_code,100,matched upstream
@@ -12247,6 +12243,7 @@ func_01F0C22C,net/01F0C22C,core,96,matched upstream
 func_01F0C2A8,net/01F0C2A8,core,96,matched upstream
 func_01F0C410,net/01F0C410,core,96,matched upstream
 func_01F0C7D4,net/01F0C7D4,core,96,matched upstream
+func_01ED8528,main/net.text/01EDxxxx,core,96,matched here (not yet upstream)
 func_L01_004265B0,Shared level code,level_code,96,matched upstream
 func_L01_0043C8C8,Shared level code,level_code,96,matched upstream
 func_L01_0044AC50,Shared level code,level_code,96,matched upstream
@@ -12262,6 +12259,7 @@ func_L01_00499260,Shared level code,level_code,96,matched upstream
 func_L01_004B6CC8,Shared level code,level_code,96,matched upstream
 func_L01_004B8FD8,Shared level code,level_code,96,matched upstream
 func_L02_004CBF38,Shared level code,level_code,96,matched upstream
+func_L02_004CC318,Shared level code,level_code,96,matched here (not yet upstream)
 func_L00_0058E600,Shared level code,level_code,96,matched upstream
 func_L00_005A00F8,Shared level code,level_code,96,matched upstream
 func_L00_005B2DB8,Shared level code,level_code,96,matched upstream
@@ -13474,6 +13472,7 @@ func_L00_00710700,Level 00: Multiplayer Menu,level_code,72,matched upstream
 func_L00_00714B98,Level 00: Multiplayer Menu,level_code,72,matched upstream
 func_L00_007152E8,Level 00: Multiplayer Menu,level_code,72,matched upstream
 func_L00_0071ADF0,Level 00: Multiplayer Menu,level_code,72,matched upstream
+func_L00_00730510,Level 00: Multiplayer Menu,level_code,72,matched here (not yet upstream)
 func_L00_0073B928,Level 00: Multiplayer Menu,level_code,72,matched upstream
 func_L00_0073D9E8,Level 00: Multiplayer Menu,level_code,72,matched here (not yet upstream)
 func_L00_0075CA50,Level 00: Multiplayer Menu,level_code,72,matched upstream
@@ -16842,6 +16841,7 @@ func_L05_004690E8,Shared level code,level_code,20,matched upstream
 func_L01_004787D0,Shared level code,level_code,20,matched upstream
 func_L05_00492D88,Shared level code,level_code,20,matched upstream
 func_L04_0049E910,Shared level code,level_code,20,matched upstream
+func_L04_0049F3D0,Shared level code,level_code,20,matched here (not yet upstream)
 func_L01_004B1358,Shared level code,level_code,20,matched upstream
 func_L06_004C8430,Shared level code,level_code,20,matched upstream
 func_L01_004DC548,Shared level code,level_code,20,matched upstream
