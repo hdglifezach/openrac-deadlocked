@@ -5,21 +5,21 @@ Made by `decomp/tools/make_progress.py` from rac4-decomp's published progress re
 | | functions | code (bytes) | share of all code |
 |---|---:|---:|---:|
 | Matched in rac4-decomp | 12208 | 2061112 | 35.71% |
-| Matched here, not yet in rac4-decomp ([matched/](matched/)) | 360 | 116000 | +2.01% |
-| **Together** | **12568** | **2177112** | **37.72%** |
-| Still to do | 5763 | 3594112 | 62.28% |
+| Matched here, not yet in rac4-decomp ([matched/](matched/)) | 361 | 117104 | +2.03% |
+| **Together** | **12569** | **2178216** | **37.74%** |
+| Still to do | 5762 | 3593008 | 62.26% |
 | All functions | 18331 | 5771224 | 100% |
 
-Of the 388 files in [matched/](matched/), 0 have since been matched in rac4-decomp too (done there in parallel); they count as upstream above.
+Of the 389 files in [matched/](matched/), 0 have since been matched in rac4-decomp too (done there in parallel); they count as upstream above.
 
-So the game is **not** fully decompiled yet: about a quarter of its code is matched. Most matched functions are small; what is left is mostly large functions (sizes of the ones still to do: 2 - 8 KB: 359, 500 B - 2 KB: 1698, over 8 KB: 17, under 500 B: 3689).
+So the game is **not** fully decompiled yet: about a quarter of its code is matched. Most matched functions are small; what is left is mostly large functions (sizes of the ones still to do: 2 - 8 KB: 359, 500 B - 2 KB: 1697, over 8 KB: 17, under 500 B: 3689).
 
 ## By area
 
 | area | code | matched upstream | matched here | functions still to do |
 |---|---:|---:|---:|---:|
 | level_code | 3579444 | 27.7% | 1.96% | 3396 |
-| core | 2191780 | 48.9% | 2.10% | 2367 |
+| core | 2191780 | 48.9% | 2.15% | 2366 |
 
 ## Biggest functions still to do
 

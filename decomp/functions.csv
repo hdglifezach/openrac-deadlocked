@@ -902,7 +902,6 @@ func_L00_0058CBD0,Shared level code,level_code,1112,not started
 func_L00_005577A8,Level 00: Multiplayer Menu,level_code,1112,not started
 func_L01_0052D098,Level 01: Dreadzone Station (and 21),level_code,1112,not started
 func_L01_00502B80,Level 01: Dreadzone Station (and 21),level_code,1108,not started
-func_004CE660,main/.text/004Cxxxx,core,1104,not started
 func_01EC0628,main/net.text/01ECxxxx,core,1104,not started
 func_00446E90,main/.text/0044xxxx,core,1100,not started
 func_L01_00479938,Shared level code,level_code,1100,not started
@@ -5777,6 +5776,7 @@ func_L00_00511288,Level 00: Multiplayer Menu,level_code,1112,matched upstream
 func_0051A998,game/0051A998,core,1108,matched upstream
 func_L00_00567E30,Level 00: Multiplayer Menu,level_code,1108,matched upstream
 func_0049FBF0,game/0049FBF0,core,1104,matched upstream
+func_004CE660,main/.text/004Cxxxx,core,1104,matched here (not yet upstream)
 func_L00_004FCCC8,Level 00: Multiplayer Menu,level_code,1104,matched upstream
 func_L00_00719430,Level 00: Multiplayer Menu,level_code,1104,matched upstream
 func_L41_003D6AD0,Level 41: Battledome Tower (all 22 multiplayer maps),level_code,1104,matched upstream
