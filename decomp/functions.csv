@@ -797,7 +797,6 @@ func_0044B800,main/.text/0044xxxx,core,1296,not started
 func_L01_004D9BD0,Shared level code,level_code,1296,not started
 func_L01_004E8580,Shared level code,level_code,1296,not started
 func_L00_005962F8,Shared level code,level_code,1296,not started
-func_0049BAB0,main/.text/0049xxxx,core,1292,not started
 func_L05_003E3990,Shared level code,level_code,1292,not started
 func_L01_003EF110,Shared level code,level_code,1292,not started
 func_L01_00412028,Shared level code,level_code,1292,not started
@@ -6504,6 +6503,7 @@ func_L00_0053B3B0,Level 00: Multiplayer Menu,level_code,1360,matched here (not y
 func_L00_00762A48,Level 00: Multiplayer Menu,level_code,1356,matched here (not yet upstream)
 func_L00_0051EF78,Level 00: Multiplayer Menu,level_code,1336,matched upstream
 func_00540B40,game/00540B40,core,1300,matched upstream
+func_0049BAB0,main/.text/0049xxxx,core,1292,matched here (not yet upstream)
 func_L00_0059AB30,Shared level code,level_code,1292,matched upstream
 func_00136788,libm/wf_pow,core,1288,matched upstream
 func_L00_00737230,Level 00: Multiplayer Menu,level_code,1280,matched upstream
