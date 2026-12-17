@@ -858,7 +858,6 @@ func_004358E8,main/.text/0043xxxx,core,1220,not started
 func_L01_00412C40,Shared level code,level_code,1220,not started
 func_L00_0052E1A0,Level 00: Multiplayer Menu,level_code,1220,not started
 func_0041A7A8,main/.text/0041xxxx,core,1216,not started
-func_004C9C20,main/.text/004Cxxxx,core,1216,not started
 func_L01_0050EE88,Level 01: Dreadzone Station (and 21),level_code,1216,not started
 func_005232C0,main/.text/0052xxxx,core,1212,not started
 func_L01_003CE3A8,Shared level code,level_code,1212,not started
@@ -6516,6 +6515,7 @@ func_L00_0071EF40,Level 00: Multiplayer Menu,level_code,1252,matched here (not y
 func_00143290,main/core.text/0014xxxx,core,1240,matched here (not yet upstream)
 func_004BE3A0,game/004BE3A0,core,1236,matched upstream
 func_01EC38D0,main/net.text/01ECxxxx,core,1220,matched here (not yet upstream)
+func_004C9C20,main/.text/004Cxxxx,core,1216,matched here (not yet upstream)
 func_L00_0053CA88,Level 00: Multiplayer Menu,level_code,1208,matched here (not yet upstream)
 func_L00_0052B248,Level 00: Multiplayer Menu,level_code,1196,matched here (not yet upstream)
 func_L00_004FB430,Level 00: Multiplayer Menu,level_code,1184,matched here (not yet upstream)
