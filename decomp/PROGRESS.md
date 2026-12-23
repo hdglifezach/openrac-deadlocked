@@ -1,6 +1,6 @@
 # Deadlocked decomp progress: OpenRAC rac4-decomp vs. the matches here
 
-Made by `decomp/tools/make_progress.py` from rac4-decomp's published progress report (its `progress` branch) on 2026-12-22. Every function is listed in [functions.csv](functions.csv) with its status.
+Made by `decomp/tools/make_progress.py` from rac4-decomp's published progress report (its `progress` branch) on 2026-12-23. Every function is listed in [functions.csv](functions.csv) with its status.
 
 | | functions | code (bytes) | share of all code |
 |---|---:|---:|---:|
