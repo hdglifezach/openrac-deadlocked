@@ -4,22 +4,22 @@ Made by `decomp/tools/make_progress.py` from rac4-decomp's published progress re
 
 | | functions | code (bytes) | share of all code |
 |---|---:|---:|---:|
-| Matched in rac4-decomp | 13674 | 2571952 | 44.55% |
-| Matched here, not yet in rac4-decomp ([matched/](matched/)) | 62 | 13684 | +0.24% |
-| **Together** | **13736** | **2585636** | **44.79%** |
-| Still to do | 4920 | 3187636 | 55.21% |
-| All functions | 18656 | 5773272 | 100% |
+| Matched in rac4-decomp | 13922 | 2659708 | 46.64% |
+| Matched here, not yet in rac4-decomp ([matched/](matched/)) | 62 | 13112 | +0.23% |
+| **Together** | **13984** | **2672820** | **46.87%** |
+| Still to do | 4806 | 3029684 | 53.13% |
+| All functions | 18790 | 5702504 | 100% |
 
-Of the 72 files in [matched/](matched/), 0 have since been matched in rac4-decomp too (done there in parallel); they count as upstream above.
+Of the 71 files in [matched/](matched/), 0 have since been matched in rac4-decomp too (done there in parallel); they count as upstream above.
 
-So the game is **not** fully decompiled yet: about a quarter of its code is matched. Most matched functions are small; what is left is mostly large functions (sizes of the ones still to do: 2 - 8 KB: 334, 500 B - 2 KB: 1482, over 8 KB: 16, under 500 B: 3088).
+So the game is **not** fully decompiled yet: about a quarter of its code is matched. Most matched functions are small; what is left is mostly large functions (sizes of the ones still to do: 2 - 8 KB: 322, 500 B - 2 KB: 1410, over 8 KB: 15, under 500 B: 3059).
 
 ## By area
 
 | area | code | matched upstream | matched here | functions still to do |
 |---|---:|---:|---:|---:|
-| level_code | 3581916 | 36.6% | 0.03% | 2977 |
-| core | 2191356 | 57.6% | 0.58% | 1943 |
+| level_code | 3517228 | 38.9% | 0.02% | 2859 |
+| core | 2185276 | 59.0% | 0.56% | 1947 |
 
 ## Biggest functions still to do
 
@@ -32,23 +32,23 @@ So the game is **not** fully decompiled yet: about a quarter of its code is matc
 | func_00417038 | main/.text/0041xxxx | 13408 |
 | func_L05_004D6DC0 | Level 05: Dark Cathedral (and 25) | 12804 |
 | func_L00_006AE1E0 | Shared level code | 10676 |
-| func_L00_006D3950 | Level 00: Multiplayer Menu | 10472 |
 | func_L01_004E0558 | Level 01: Dreadzone Station (and 21) | 10224 |
 | func_0042BD60 | main/.text/0042xxxx | 9808 |
 | func_L15_004D97B8 | Level 15: Control Level (and 35) | 9240 |
 | func_L04_0049A540 | Shared level code | 8792 |
 | func_L01_00507260 | Level 01: Dreadzone Station (and 21) | 8624 |
 | func_L01_004CC2E0 | Shared level code | 8160 |
-| func_003F1978 | main/.text/003Fxxxx | 8064 |
+| func_003F19A0 | main/.text/003Fxxxx | 8024 |
 | func_01EAED20 | main/net.text/01EAxxxx | 8008 |
 | func_L01_004D0BF8 | Shared level code | 7964 |
 | func_L01_004BE618 | Shared level code | 7912 |
-| func_004013D0 | main/.text/0040xxxx | 7744 |
 | func_L01_004B4600 | Shared level code | 7632 |
 | func_L01_004027A0 | Shared level code | 7596 |
 | func_L01_00460530 | Shared level code | 7564 |
-| func_L00_006D6238 | Level 00: Multiplayer Menu | 7532 |
 | func_L01_003F5B48 | Shared level code | 7520 |
 | func_L01_00457260 | Shared level code | 7488 |
+| func_L01_0040C8E0 | Shared level code | 7384 |
+| func_L01_00441AB0 | Shared level code | 7240 |
+| func_L00_00561548 | Level 00: Multiplayer Menu | 6552 |
 
 "Matched upstream" counts what rac4-decomp's own report counts as 100%; "matched here" are the files in [matched/](matched/) (checked byte-for-byte with rac4-decomp's `try_func`, not yet merged there). Functions only in our list but missing from the report (renamed or split upstream) are not counted.
